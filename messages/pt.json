@@ -1,0 +1,1516 @@
+{
+  "HomePage": {
+    "heroSection": {
+      "title": "Pessoas e projectos importam no desenvolvimento das <b>instituições</b>",
+      "description": "Pretendemos estabelecer parcerias fortes e sustentáveis, que asseguram o crescimento das instituições.",
+      "translatedTitle": "{t('title')}",
+      "aboutLink": "{t('about')}"
+    },
+    "bannerSection": {
+      "backgroundImage": "Section.src",
+      "logo": {
+        "src": "Logo",
+        "alt": "Logo Consullab",
+        "width": 72,
+        "height": 34
+      },
+      "title": "Nossos advogados certificados",
+      "description": "Uma equipa certificada pelas instituições de prestígio"
+    },
+    "sliderSection": {
+      "images": [
+        "Slider8",
+        "Slider3",
+        "Slider4",
+        "Slider5",
+        "Slider6",
+        "Slider7",
+        "Slider1"
+      ]
+    },
+    "aboutSection": {
+      "backgroundImage": "TeamConsullab.src",
+      "title": "CONSULLAB",
+      "subtitle": "Sobre nós",
+      "description1": "A Consullab é uma empresa de direito angolano que actua no domínio da consultoria jurídica, financeira, fiscal, prestando todo auxilio, numa modalidade a que denominamos de consultoria institucional para evidenciar a perspectiva integrada e multifacética da sua actuação.",
+
+      "description2": "Analisamos minuciosamente cada situação para oferecer as melhores soluções jurídicas, com foco em resultados práticos e eficientes."
+    },
+    "valuesSection": {
+      "values1": {
+        "icon": "FiEye",
+        "title": "Transparência",
+        "description": "Os nossos projectos privilegiam soluções fundamentadas e justificáveis, não havendo dúvidas sobre a sua proveniência e eficiência"
+      },
+      "values2": {
+        "icon": "FiUsers",
+        "title": "Democracia",
+        "description": "Os nossos projectos são construídos de forma conjunta com os parceiros/clientes, numa perspectiva de diálogo permanente e livre"
+      },
+      "values3": {
+        "icon": "FiBarChart",
+        "title": "Progresso",
+        "description": "Acompanhamos os nossos parceiros e medimos o seu crescimento. As metas inicialmente determinadas são regularmente avaliadas, havendo uma forte preocupação com a sua efectivação."
+      }
+    },
+    "statsSection": {
+      "title": "A consultoria",
+      "description": "Entendemos que cada cliente é único, e por isso nossa abordagem é sempre personalizada. Analisamos minuciosamente cada situação para oferecer as melhores soluções jurídicas, com foco em resultados práticos e eficientes. Nosso compromisso é com o sucesso e a satisfação de nossos clientes, garantindo que suas questões jurídicas sejam tratadas com a devida atenção e profissionalismo.",
+      "stats1": {
+        "number": "+60",
+        "title": "Pareceres",
+        "description": "emitidos sobre uma quantidade significativa de casos."
+      },
+      "stats2": {
+        "number": "+100",
+        "title": "Formações",
+        "description": "capacitamos muitos quadros em diversas matérias"
+      },
+      "stats3": {
+        "number": "+30",
+        "title": "Diplomas",
+        "description": "elaborados, entre leis, decretos e regulamentos."
+      },
+      "card": {
+        "title": "SOBRE NÓS",
+        "description": "História e competências da nossa consultoria"
+      }
+    },
+    "servicesSection": {
+      "title": "Nossos serviços",
+      "subtitle": "Actuamos nas áreas mais complexas do direito, oferecendo serviços de diversas naturezas.",
+      "titleService": "serviços",
+      "noServicesMessage": "Nenhum serviço encontrado",
+      "services1": {
+        "title": "REALIZAÇÃO DE DIAGNOSTICOS INSTITUCIONAL",
+        "number": "01"
+      },
+      "services2": {
+        "title": "ELABORAÇÃO DE PLANOS ESTRATÉGICOS",
+        "number": "02"
+      },
+      "services3": {
+        "title": "CONSULTORIA EM CONTRATAÇÃO PÚBLICA",
+        "number": "03"
+      },
+      "services4": {
+        "title": "CONSULTORIA JURÍDICA ESPECIALIZADA",
+        "number": "04"
+      },
+      "services5": {
+        "title": "ELABORAÇÃO DE NORMAS",
+        "number": "05"
+      },
+      "services6": {
+        "title": "FORMAÇÕES ESPECIALIZADAS",
+        "number": "06"
+      },
+      "services7": {
+        "title": "CONSULTORIA EM MATÉRIA DE RECURSOS HUMANOS",
+        "number": "07"
+      }
+    },
+    "quoteSection": {
+      "quote": "Na Consullab, acreditamos que a transparência é a base de toda relação de confiança. Nosso compromisso é ser claro, honesto e direto com nossos clientes, para que eles sempre saibam onde estão e para onde estamos indo juntos.",
+      "description": "Acreditamos que o verdadeiro valor de uma consultoria jurídica está na capacidade de antecipar problemas e criar estratégias que protejam e impulsionem os negócios dos nossos clientes."
+    },
+    "ceoSection": {
+      "image": {
+        "src": "CEO",
+        "alt": "CEO da Consullab"
+      },
+      "name": "Jorge Sampaio",
+      "title": "CEO & Fundador do escritório Consullab"
+    },
+    "teamSection": {
+      "title": "Nossa equipa",
+      "subtitle": "Encarnando excelência, profissionalismo, confiabilidade e criatividade, temos uma equipa com uma ampla gama de especializações.",
+      "description1": "Na Consullab, acreditamos que o sucesso de nossos clientes começa com a força e a excelência de nossa equipe. Composta por advogados, consultores, economistas e gestores altamente qualificados e especialistas em diversas áreas. Nossa equipe é o alicerce que sustenta cada serviço que oferecemos.",
+      "description2": "Valorizamos a colaboração em nossa equipe, acreditando que as melhores soluções surgem quando mentes brilhantes trabalham juntas. Nossa abordagem integrada nos permite considerar todas as facetas de um problema jurídico, oferecendo soluções mais completas e robustas.",
+      "cta": "Conheça toda a equipa"
+    },
+    "blogSection": {
+      "title": "Nosso blog de notícias",
+      "subtitle": "As ultimas noticias ligadas a Consullab",
+      "news1": {
+        "date": "18/04/2024",
+        "content": "Três mudanças legislativas recentes"
+      },
+      "news2": {
+        "date": "18/04/2024",
+        "content": "Três mudanças legislativas recentes"
+      },
+      "card": {
+        "title": "BLOG",
+        "description": "Um mar de notícias para otimizar o seu conhecimento"
+      },
+      "image": {
+        "src": "Blog",
+        "alt": "Blog da consullab"
+      }
+    }
+  },
+
+  "header": {
+    "contact": {
+      "phone": "+244 931 931 182",
+      "email": "geral@consullab.co.ao"
+    },
+    "menu": {
+      "home": "Início",
+      "services": {
+        "label": "Serviços",
+        "description": "Priorizamos os objetivos de cada instituição.",
+        "sections": {
+          "title": "NOSSOS SERVIÇOS",
+          "items": {
+            "diagnostics": "Realização de diagnosticos institucionais",
+            "public_contracting": "Consultoria em contratação pública",
+            "strategic_plans": "Elaboração de planos estratétigicos",
+            "legal_consulting": "Consultoria jurídica especializada",
+            "standards_development": "Elaboração de normas",
+            "specialized_training": "Formações especializadas",
+            "hr_consulting": "Consultoria em Matéria de Recursos Humanos"
+          }
+        }
+      },
+      "team": {
+        "label": "Equipa",
+        "description": "Uma organização multifuncional pronta para resolver o seu problema.",
+        "sections": {
+          "title": "EQUIPA",
+          "items": {
+            "team_overview": "Visão Geral da Equipa",
+            "careers": "Carreiras"
+          }
+        }
+      },
+      "about_us": "Sobre Nós",
+      "blog": "Blog",
+      "languages": {
+        "label": "Idioma",
+        "options": {
+          "pt": "Português",
+          "en": "Inglês"
+        }
+      }
+    }
+  },
+
+  "footer": {
+    "menu": {
+      "title": "Menu",
+      "home": "Home",
+      "services": "Serviços",
+      "about": "Sobre",
+      "blog": "Blog",
+      "contact": "Contacto"
+    },
+    "specialization": {
+      "title": "Especialização",
+      "publicConsulting": "Consultoria em contratação pública",
+      "specializedConsulting": "Consultoria especializada",
+      "legalDrafting": "Elaboração de diplomas legais",
+      "training": "Formações"
+    },
+    "contact": {
+      "title": "Contactar",
+      "phone": "+244 933 692 481",
+      "email": "geral@consullab.co.ao",
+      "facebook": "Facebook",
+      "linkedin": "LinkedIn"
+    },
+    "legal": {
+      "title": "Legal",
+      "privacyPolicy": "Políticas de Privacidade",
+      "termsConditions": "Termos e Condições"
+    },
+    "allRightsReserved": "Todos os direitos reservados.",
+    "developedBy": "Desenvolvido por © 2024 SAGA Tech Service."
+  },
+  "services": {
+    "title": "SERVIÇOS",
+    "subtitle": "Primamos pelos objectivos de cada instituição",
+    "description": "A Consullab actua nas mais diversas áreas do direito, prestando serviços de âmbito nacional e internacional",
+    "imageAlt": "Serviços da Cosullab",
+    "listTitle": "NOSSOS SERVIÇOS"
+  },
+  "servicesList": {
+    "1": {
+      "id": "1",
+      "title": "REALIZAÇÃO DE DIAGNOSTICOS INSTITUCIONAIS",
+      "href": "/servico/realizacao-de-diagnosticos-institucionais"
+    },
+    "2": {
+      "id": "2",
+      "title": "ELABORAÇÃO DE NORMAS",
+      "href": "/servico/elaboracao-de-normas"
+    },
+    "3": {
+      "id": "3",
+      "title": "ELABORAÇÃO DE PLANOS ESTRATÉGICOS",
+      "href": "/servico/elaboracao-de-planos-estratetigicos"
+    },
+    "4": {
+      "id": "4",
+      "title": "FORMAÇÕES ESPECIALIZADAS",
+      "href": "/servico/Formacoes-especializadas"
+    },
+    "5": {
+      "id": "5",
+      "title": "CONSULTORIA EM CONTRATAÇÃO PÚBLICA",
+      "href": "/servico/consultoria-em-contratacao-publica"
+    },
+    "6": {
+      "id": "6",
+      "title": "CONSULTORIA EM MATÉRIA DE RECURSOS HUMANOS",
+      "href": "/servico/consultoria-em-materia-de-recursos-humanos"
+    },
+    "7": {
+      "id": "7",
+      "title": "CONSULTORIA JURÍDICA ESPECIALIZADA",
+      "href": "/servico/consultoria-juridica-especializada"
+    }
+  },
+
+  "servicesDetails1": {
+    "breadcrumb": {
+      "services": "SERVIÇOS"
+    },
+    "diagnostics": {
+      "title": "Realização de diagnósticos Institucionais",
+      "description": "Toda construção e planificação das actividades de uma instituição exige a realização de diagnósticos profundo para determinar a real situação da instituição de modo a criar soluções para problemas reais e mais adequadas por assentarem em levantamentos reais da situação da organização.",
+      "descriptionLabel": "Descrição",
+      "areasLabel": "Áreas de incidência",
+      "areasDescription": "O diagnostico institucional abrange diversas áreas de trabalho"
+    },
+    "news": {
+      "title": "Notícias do serviço",
+      "ViewAllNews": "VER TODAS NOTÍCIAS",
+      "BackToBegin": "VOLTAR AO INÍCIO"
+    },
+    "serviceList": {
+      "title": "NOSSOS SERVIÇOS",
+      "items": [
+        {
+          "id": "1",
+          "title": "REALIZAÇÃO DE DIAGNOSTICOS INSTITUCIONAIS",
+          "number": "1",
+          "href": "/servico/diagnosticos-institucionais"
+        },
+        {
+          "id": "2",
+          "title": "ELABORAÇÃO DE NORMAS",
+          "number": "2",
+          "href": "/servico/elaboracao-de-normas"
+        },
+        {
+          "id": "3",
+          "title": "ELABORAÇÃO DE PLANOS ESTRATÉGICOS",
+          "number": "3",
+          "href": "/servico/planos-estrategicos"
+        },
+        {
+          "id": "4",
+          "title": "FORMAÇÕES ESPECIALIZADAS",
+          "number": "4",
+          "href": "/servico/formacoes-especializadas"
+        },
+        {
+          "id": "5",
+          "title": "CONSULTORIA EM CONTRATAÇÃO PÚBLICA",
+          "number": "5",
+          "href": "/servico/contratacao-publica"
+        },
+        {
+          "id": "6",
+          "title": "CONSULTORIA EM MATÉRIA DE RECURSOS HUMANOS",
+          "number": "6",
+          "href": "/servico/recursos-humanos"
+        },
+        {
+          "id": "7",
+          "title": "CONSULTORIA JURÍDICA ESPECIALIZADA",
+          "number": "7",
+          "href": "/servico/consultoria-juridica"
+        }
+      ]
+    },
+    "buttons": {
+      "viewAllNews": "VER TODAS NOTÍCIAS"
+    }
+  },
+
+  "DiagnosticsServiceDetails1": {
+    "1": {
+      "id": "1",
+      "number": "1",
+      "title": "Diagnostico normativo",
+      "description": {
+        "1": "Identificação dos regulamentos e normas existentes na instituição;",
+        "2": "Analise da aplicação prática dos actuas normas e regulamentos;",
+        "3": "Identificação de lacunas regulamentares na instituição."
+      }
+    },
+    "2": {
+      "id": "2",
+      "number": "2",
+      "title": "Diagnostico jurídico",
+      "description": {
+        "1": "Levantamento dos dados dos processos jurídicos da instituição;",
+        "2": "Identificação dos principais documentos jurídicos que tramitam na instituição;",
+        "3": "Identificação do regime jurídico aplicável a instituição."
+      }
+    },
+    "3": {
+      "id": "3",
+      "number": "3",
+      "title": "Diagnostico formativo",
+      "description": {
+        "1": "Identificação do quadro formativo dos colaboradores;",
+        "2": "Identificação das necessidades formativas dos colaboradores."
+      }
+    },
+    "4": {
+      "id": "4",
+      "number": "4",
+      "title": "Diagnostico em arquivo",
+      "description": {
+        "1": "Levantamento dos principais documentos que tramitam na instituição;",
+        "2": "Identificação da forma de organização dos arquivos da instituição."
+      }
+    }
+  },
+  "itemsNews1": {
+    "1": {
+      "date": "18/04/2024",
+      "content": "Representando os interesses de vários credores no processo de falência da maior fábrica de malte do México",
+      "url": "/noticias/falencia-fabrica-malte"
+    },
+    "2": {
+      "date": "19/04/2024",
+      "content": "Novo acordo firmado com parceiros internacionais para expansão de serviços",
+      "url": "/noticias/acordo-expansao-servico"
+    },
+    "3": {
+      "date": "20/04/2024",
+      "content": "Lançamento de programa de mentoria para jovens advogados",
+      "url": "/noticias/programa-mentoria"
+    },
+    "4": {
+      "date": "21/04/2024",
+      "content": "Participação em conferência internacional sobre direito empresarial",
+      "url": "/noticias/conferencia-direito-empresarial"
+    }
+  },
+
+  "servicesDetails2": {
+    "breadcrumb": {
+      "services": "SERVIÇOS"
+    },
+    "diagnostics": {
+      "title": "Elaboração de Planos Estratégicos",
+      "description": "Toda construção e planificação das actividades de uma instituição exige a realização de diagnósticos profundo para determinar a real situação da instituição de modo a criar soluções para problemas reais e mais adequadas por assentarem em levantamentos reais da situação da organização.",
+      "descriptionLabel": "Descrição",
+      "areasLabel": "Áreas de incidência",
+      "areasDescription": "O diagnostico institucional abrange diversas áreas de trabalho"
+    },
+    "news": {
+      "title": "Notícias do serviço",
+      "ViewAllNews": "VER TODAS NOTÍCIAS",
+      "BackToBegin": "VOLTAR AO INÍCIO"
+    },
+    "serviceList": {
+      "title": "NOSSOS SERVIÇOS",
+      "items": [
+        {
+          "id": "1",
+          "title": "REALIZAÇÃO DE DIAGNOSTICOS INSTITUCIONAIS",
+          "number": "1",
+          "href": "/servico/diagnosticos-institucionais"
+        },
+        {
+          "id": "2",
+          "title": "ELABORAÇÃO DE NORMAS",
+          "number": "2",
+          "href": "/servico/elaboracao-de-normas"
+        },
+        {
+          "id": "3",
+          "title": "ELABORAÇÃO DE PLANOS ESTRATÉGICOS",
+          "number": "3",
+          "href": "/servico/planos-estrategicos"
+        },
+        {
+          "id": "4",
+          "title": "FORMAÇÕES ESPECIALIZADAS",
+          "number": "4",
+          "href": "/servico/formacoes-especializadas"
+        },
+        {
+          "id": "5",
+          "title": "CONSULTORIA EM CONTRATAÇÃO PÚBLICA",
+          "number": "5",
+          "href": "/servico/contratacao-publica"
+        },
+        {
+          "id": "6",
+          "title": "CONSULTORIA EM MATÉRIA DE RECURSOS HUMANOS",
+          "number": "6",
+          "href": "/servico/recursos-humanos"
+        },
+        {
+          "id": "7",
+          "title": "CONSULTORIA JURÍDICA ESPECIALIZADA",
+          "number": "7",
+          "href": "/servico/consultoria-juridica"
+        }
+      ]
+    },
+    "buttons": {
+      "viewAllNews": "VER TODAS NOTÍCIAS"
+    }
+  },
+  "DiagnosticsServiceDetails2": {
+    "1": {
+      "id": "1",
+      "number": "1",
+      "title": "Elaboração de planos estratégicos",
+      "description": {
+        "1": "Analise e determinação de novos mercados;",
+        "2": "Criação de objetivos de medio e longo prazo;"
+      }
+    },
+    "2": {
+      "id": "2",
+      "number": "2",
+      "title": "Elaboração de planos operacionais",
+      "description": {
+        "1": "Criação de mecanismos de actuação da instituição;",
+        "2": "Estruturação da área operacional;"
+      }
+    }
+  },
+
+  "itemsNews2": {
+    "1": {
+      "date": "18/04/2024",
+      "content": "Representando os interesses de vários credores no processo de falência da maior fábrica de malte do México",
+      "url": "/noticias/falencia-fabrica-malte"
+    },
+    "2": {
+      "date": "19/04/2024",
+      "content": "Novo acordo firmado com parceiros internacionais para expansão de serviços",
+      "url": "/noticias/acordo-expansao-servico"
+    },
+    "3": {
+      "date": "20/04/2024",
+      "content": "Lançamento de programa de mentoria para jovens advogados",
+      "url": "/noticias/programa-mentoria"
+    },
+    "4": {
+      "date": "21/04/2024",
+      "content": "Participação em conferência internacional sobre direito empresarial",
+      "url": "/noticias/conferencia-direito-empresarial"
+    }
+  },
+  "servicesDetails3": {
+    "breadcrumb": {
+      "services": "SERVIÇOS"
+    },
+    "diagnostics": {
+      "title": "Consultoria em Contratação Pública",
+      "description": "Actuamos em todos os domínios da contratação Pública auxiliando as  instituições públicas no processo de aquição de bens e serviços, bem como concessão  de serviços públicos ou bens de domínio público.",
+      "descriptionLabel": "Descrição",
+      "areasLabel": "Áreas de incidência",
+      "areasDescription": "Consultoria em Contratação Pública abrange diversas áreas de trabalho"
+    },
+    "news": {
+      "title": "Notícias do serviço",
+      "ViewAllNews": "VER TODAS NOTÍCIAS",
+      "BackToBegin": "VOLTAR AO INÍCIO"
+    },
+    "serviceList": {
+      "title": "NOSSOS SERVIÇOS",
+      "items": [
+        {
+          "id": "1",
+          "title": "REALIZAÇÃO DE DIAGNOSTICOS INSTITUCIONAIS",
+          "number": "1",
+          "href": "/servico/diagnosticos-institucionais"
+        },
+        {
+          "id": "2",
+          "title": "ELABORAÇÃO DE NORMAS",
+          "number": "2",
+          "href": "/servico/elaboracao-de-normas"
+        },
+        {
+          "id": "3",
+          "title": "ELABORAÇÃO DE PLANOS ESTRATÉGICOS",
+          "number": "3",
+          "href": "/servico/planos-estrategicos"
+        },
+        {
+          "id": "4",
+          "title": "FORMAÇÕES ESPECIALIZADAS",
+          "number": "4",
+          "href": "/servico/formacoes-especializadas"
+        },
+        {
+          "id": "5",
+          "title": "CONSULTORIA EM CONTRATAÇÃO PÚBLICA",
+          "number": "5",
+          "href": "/servico/contratacao-publica"
+        },
+        {
+          "id": "6",
+          "title": "CONSULTORIA EM MATÉRIA DE RECURSOS HUMANOS",
+          "number": "6",
+          "href": "/servico/recursos-humanos"
+        },
+        {
+          "id": "7",
+          "title": "CONSULTORIA JURÍDICA ESPECIALIZADA",
+          "number": "7",
+          "href": "/servico/consultoria-juridica"
+        }
+      ]
+    },
+    "buttons": {
+      "viewAllNews": "VER TODAS NOTÍCIAS"
+    }
+  },
+  "DiagnosticsServiceDetails3": {
+    "1": {
+      "id": "1",
+      "number": "1",
+      "title": "Realização de estudos",
+      "description": {
+        "1": "Identificação das necessidades aquisitivas da instituição;",
+        "2": "Estudos de marcados;",
+        "3": "Elaboração de termos de referência."
+      }
+    },
+    "2": {
+      "id": "2",
+      "number": "2",
+      "title": "Condução de procedimentos de contratação pública",
+      "description": {
+        "1": "Elaboração de peças de procedimento;",
+        "2": "Analise e avaliação de propostas;",
+        "3": "Respostas a impugnações administrativas e judiciais."
+      }
+    },
+    "3": {
+      "id": "3",
+      "number": "3",
+      "title": "Concessões",
+      "description": {
+        "1": "Estruturação e condução de concessões de serviços públicos;",
+        "2": "Estruturação e condução de concessões de bens de domínio público;",
+        "3": "Estruturação e condução de procedimentos para parcerias público-privadas."
+      }
+    }
+  },
+
+  "itemsNews3": {
+    "1": {
+      "date": "18/04/2024",
+      "content": "Representando os interesses de vários credores no processo de falência da maior fábrica de malte do México",
+      "url": "/noticias/falencia-fabrica-malte"
+    },
+    "2": {
+      "date": "19/04/2024",
+      "content": "Novo acordo firmado com parceiros internacionais para expansão de serviços",
+      "url": "/noticias/acordo-expansao-servico"
+    },
+    "3": {
+      "date": "20/04/2024",
+      "content": "Lançamento de programa de mentoria para jovens advogados",
+      "url": "/noticias/programa-mentoria"
+    },
+    "4": {
+      "date": "21/04/2024",
+      "content": "Participação em conferência internacional sobre direito empresarial",
+      "url": "/noticias/conferencia-direito-empresarial"
+    }
+  },
+
+  "servicesDetails4": {
+    "breadcrumb": {
+      "services": "SERVIÇOS"
+    },
+    "diagnostics": {
+      "title": "Consultoria Jurídica Especializada",
+      "description": "Actuamos em todos os domínios jurídicos, prestando todo auxilio  necessários, nas mais diversas áreas do direito.",
+      "descriptionLabel": "Descrição",
+      "areasLabel": "Áreas de incidência",
+      "areasDescription": "O diagnostico institucional abrange diversas áreas de trabalho"
+    },
+    "news": {
+      "title": "Notícias do serviço",
+      "ViewAllNews": "VER TODAS NOTÍCIAS",
+      "BackToBegin": "VOLTAR AO INÍCIO"
+    },
+    "serviceList": {
+      "title": "NOSSOS SERVIÇOS",
+      "items": [
+        {
+          "id": "1",
+          "title": "REALIZAÇÃO DE DIAGNOSTICOS INSTITUCIONAIS",
+          "number": "1",
+          "href": "/servico/diagnosticos-institucionais"
+        },
+        {
+          "id": "2",
+          "title": "ELABORAÇÃO DE NORMAS",
+          "number": "2",
+          "href": "/servico/elaboracao-de-normas"
+        },
+        {
+          "id": "3",
+          "title": "ELABORAÇÃO DE PLANOS ESTRATÉGICOS",
+          "number": "3",
+          "href": "/servico/planos-estrategicos"
+        },
+        {
+          "id": "4",
+          "title": "FORMAÇÕES ESPECIALIZADAS",
+          "number": "4",
+          "href": "/servico/formacoes-especializadas"
+        },
+        {
+          "id": "5",
+          "title": "CONSULTORIA EM CONTRATAÇÃO PÚBLICA",
+          "number": "5",
+          "href": "/servico/contratacao-publica"
+        },
+        {
+          "id": "6",
+          "title": "CONSULTORIA EM MATÉRIA DE RECURSOS HUMANOS",
+          "number": "6",
+          "href": "/servico/recursos-humanos"
+        },
+        {
+          "id": "7",
+          "title": "CONSULTORIA JURÍDICA ESPECIALIZADA",
+          "number": "7",
+          "href": "/servico/consultoria-juridica"
+        }
+      ]
+    },
+    "buttons": {
+      "viewAllNews": "VER TODAS NOTÍCIAS"
+    }
+  },
+
+  "DiagnosticsServiceDetails4": {
+    "1": {
+      "id": "1",
+      "number": "1",
+      "title": "Criação de Diplomas",
+      "description": {
+        "1": "Criação de decretos e despacho;",
+        "2": "Criação de regulamentos;",
+        "3": "Criação de avisos"
+      }
+    }
+  },
+  "itemsNews4": {
+    "1": {
+      "date": "18/04/2024",
+      "content": "Representando os interesses de vários credores no processo de falência da maior fábrica de malte do México",
+      "url": "/noticias/falencia-fabrica-malte"
+    },
+    "2": {
+      "date": "19/04/2024",
+      "content": "Novo acordo firmado com parceiros internacionais para expansão de serviços",
+      "url": "/noticias/acordo-expansao-servico"
+    },
+    "3": {
+      "date": "20/04/2024",
+      "content": "Lançamento de programa de mentoria para jovens advogados",
+      "url": "/noticias/programa-mentoria"
+    },
+    "4": {
+      "date": "21/04/2024",
+      "content": "Participação em conferência internacional sobre direito empresarial",
+      "url": "/noticias/conferencia-direito-empresarial"
+    }
+  },
+  "servicesDetails5": {
+    "breadcrumb": {
+      "services": "SERVIÇOS"
+    },
+    "diagnostics": {
+      "title": "Elaboração de normas",
+      "description": "Actuamos igualmente no domínio da criação de normas, qualquer que seja  a sua natureza, sejam elas internas ou externas. Trabalhamos na criação de normas de  natureza procedimental, auxiliamos na preparação dos quadros para respeito e  cumprimento destas normas. Criamos à nível interno, áreas e departamentos, cuidamos,  por isso, da organização interna de qualquer instituição.",
+      "descriptionLabel": "Descrição",
+      "areasLabel": "Áreas de incidência",
+      "areasDescription": "Elaboração de normas abrange diversas áreas de trabalho"
+    },
+    "news": {
+      "title": "Notícias do serviço",
+      "ViewAllNews": "VER TODAS NOTÍCIAS",
+      "BackToBegin": "VOLTAR AO INÍCIO"
+    },
+    "serviceList": {
+      "title": "NOSSOS SERVIÇOS",
+      "items": [
+        {
+          "id": "1",
+          "title": "REALIZAÇÃO DE DIAGNOSTICOS INSTITUCIONAIS",
+          "number": "1",
+          "href": "/servico/diagnosticos-institucionais"
+        },
+        {
+          "id": "2",
+          "title": "ELABORAÇÃO DE NORMAS",
+          "number": "2",
+          "href": "/servico/elaboracao-de-normas"
+        },
+        {
+          "id": "3",
+          "title": "ELABORAÇÃO DE PLANOS ESTRATÉGICOS",
+          "number": "3",
+          "href": "/servico/planos-estrategicos"
+        },
+        {
+          "id": "4",
+          "title": "FORMAÇÕES ESPECIALIZADAS",
+          "number": "4",
+          "href": "/servico/formacoes-especializadas"
+        },
+        {
+          "id": "5",
+          "title": "CONSULTORIA EM CONTRATAÇÃO PÚBLICA",
+          "number": "5",
+          "href": "/servico/contratacao-publica"
+        },
+        {
+          "id": "6",
+          "title": "CONSULTORIA EM MATÉRIA DE RECURSOS HUMANOS",
+          "number": "6",
+          "href": "/servico/recursos-humanos"
+        },
+        {
+          "id": "7",
+          "title": "CONSULTORIA JURÍDICA ESPECIALIZADA",
+          "number": "7",
+          "href": "/servico/consultoria-juridica"
+        }
+      ]
+    },
+    "buttons": {
+      "viewAllNews": "VER TODAS NOTÍCIAS"
+    }
+  },
+
+  "DiagnosticsServiceDetails5": {
+    "1": {
+      "id": "1",
+      "number": "1",
+      "title": "Direito empresarial",
+      "description": {
+        "1": "Constituição de empresas;",
+        "2": "Alteração de estruturas de empresas;",
+        "3": "Acessória a Conselhos de Administração."
+      }
+    },
+    "2": {
+      "id": "2",
+      "number": "2",
+      "title": "Direito administrativo",
+      "description": {
+        "1": "Tramitação de procedimentos administrativos;",
+        "2": "Contencioso administrativo;",
+        "3": "Formalismos administrativo das instituições públicas;"
+      }
+    },
+    "3": {
+      "id": "3",
+      "number": "3",
+      "title": "Direcito civil",
+      "description": {
+        "1": "Legalização de bem imóvel e móveis;",
+        "2": "Elaboração de contratos;",
+        "3": "Representação e mandato."
+      }
+    }
+  },
+  "itemsNews5": {
+    "1": {
+      "date": "18/04/2024",
+      "content": "Representando os interesses de vários credores no processo de falência da maior fábrica de malte do México",
+      "url": "/noticias/falencia-fabrica-malte"
+    },
+    "2": {
+      "date": "19/04/2024",
+      "content": "Novo acordo firmado com parceiros internacionais para expansão de serviços",
+      "url": "/noticias/acordo-expansao-servico"
+    },
+    "3": {
+      "date": "20/04/2024",
+      "content": "Lançamento de programa de mentoria para jovens advogados",
+      "url": "/noticias/programa-mentoria"
+    },
+    "4": {
+      "date": "21/04/2024",
+      "content": "Participação em conferência internacional sobre direito empresarial",
+      "url": "/noticias/conferencia-direito-empresarial"
+    }
+  },
+  "servicesDetails6": {
+    "breadcrumb": {
+      "services": "SERVIÇOS"
+    },
+    "diagnostics": {
+      "title": "Formações especializadas",
+      "description": "Actuamos igualmente no domínio da criação de normas, qualquer que seja  a sua natureza, sejam elas internas ou externas. Trabalhamos na criação de normas de  natureza procedimental, auxiliamos na preparação dos quadros para respeito e  cumprimento destas normas. Criamos à nível interno, áreas e departamentos, cuidamos,  por isso, da organização interna de qualquer instituição.",
+      "descriptionLabel": "Descrição",
+      "areasLabel": "Áreas de incidência",
+      "areasDescription": "Elaboração de normas abrange diversas áreas de trabalho"
+    },
+    "news": {
+      "title": "Notícias do serviço",
+      "ViewAllNews": "VER TODAS NOTÍCIAS",
+      "BackToBegin": "VOLTAR AO INÍCIO"
+    },
+    "serviceList": {
+      "title": "NOSSOS SERVIÇOS",
+      "items": [
+        {
+          "id": "1",
+          "title": "REALIZAÇÃO DE DIAGNOSTICOS INSTITUCIONAIS",
+          "number": "1",
+          "href": "/servico/diagnosticos-institucionais"
+        },
+        {
+          "id": "2",
+          "title": "ELABORAÇÃO DE NORMAS",
+          "number": "2",
+          "href": "/servico/elaboracao-de-normas"
+        },
+        {
+          "id": "3",
+          "title": "ELABORAÇÃO DE PLANOS ESTRATÉGICOS",
+          "number": "3",
+          "href": "/servico/planos-estrategicos"
+        },
+        {
+          "id": "4",
+          "title": "FORMAÇÕES ESPECIALIZADAS",
+          "number": "4",
+          "href": "/servico/formacoes-especializadas"
+        },
+        {
+          "id": "5",
+          "title": "CONSULTORIA EM CONTRATAÇÃO PÚBLICA",
+          "number": "5",
+          "href": "/servico/contratacao-publica"
+        },
+        {
+          "id": "6",
+          "title": "CONSULTORIA EM MATÉRIA DE RECURSOS HUMANOS",
+          "number": "6",
+          "href": "/servico/recursos-humanos"
+        },
+        {
+          "id": "7",
+          "title": "CONSULTORIA JURÍDICA ESPECIALIZADA",
+          "number": "7",
+          "href": "/servico/consultoria-juridica"
+        }
+      ]
+    },
+    "buttons": {
+      "viewAllNews": "VER TODAS NOTÍCIAS"
+    }
+  },
+
+  "DiagnosticsServiceDetails6": {
+    "1": {
+      "id": "1",
+      "number": "1",
+      "title": "Direito empresarial",
+      "description": {
+        "1": "Constituição de empresas;",
+        "2": "Alteração de estruturas de empresas;",
+        "3": "Acessória a Conselhos de Administração."
+      }
+    },
+    "2": {
+      "id": "2",
+      "number": "2",
+      "title": "Direito administrativo",
+      "description": {
+        "1": "Tramitação de procedimentos administrativos;",
+        "2": "Contencioso administrativo;",
+        "3": "Formalismos administrativo das instituições públicas;"
+      }
+    },
+    "3": {
+      "id": "3",
+      "number": "3",
+      "title": "Direcito civil",
+      "description": {
+        "1": "Legalização de bem imóvel e móveis;",
+        "2": "Elaboração de contratos;",
+        "3": "Representação e mandato."
+      }
+    }
+  },
+  "itemsNews6": {
+    "1": {
+      "date": "18/04/2024",
+      "content": "Representando os interesses de vários credores no processo de falência da maior fábrica de malte do México",
+      "url": "/noticias/falencia-fabrica-malte"
+    },
+    "2": {
+      "date": "19/04/2024",
+      "content": "Novo acordo firmado com parceiros internacionais para expansão de serviços",
+      "url": "/noticias/acordo-expansao-servico"
+    },
+    "3": {
+      "date": "20/04/2024",
+      "content": "Lançamento de programa de mentoria para jovens advogados",
+      "url": "/noticias/programa-mentoria"
+    },
+    "4": {
+      "date": "21/04/2024",
+      "content": "Participação em conferência internacional sobre direito empresarial",
+      "url": "/noticias/conferencia-direito-empresarial"
+    }
+  },
+  "servicesDetails7": {
+    "breadcrumb": {
+      "services": "SERVIÇOS"
+    },
+    "diagnostics": {
+      "title": "Consultoria em Matéria de Recursos Humanos",
+      "description": "Apoiamos as instituições no domínio da gestão do capital humano,  atendendo a todas as suas facetas, desde os processos de recrutamento a elaboração  dos mais diversos documentos ligados ao capital humano elaboração de contratos,  gestão de contratos, gestão de conflitos, elaboração de planos de carreira, planos de  formação, avaliação do impacto das formações, diagnósticos etc.",
+      "descriptionLabel": "Descrição",
+      "areasLabel": "Áreas de incidência",
+      "areasDescription": "Consultoria em Matéria de Recursos Humanos abrange diversas áreas de trabalho"
+    },
+    "news": {
+      "title": "Notícias do serviço",
+      "ViewAllNews": "VER TODAS NOTÍCIAS",
+      "BackToBegin": "VOLTAR AO INÍCIO"
+    },
+    "serviceList": {
+      "title": "NOSSOS SERVIÇOS",
+      "items": [
+        {
+          "id": "1",
+          "title": "REALIZAÇÃO DE DIAGNOSTICOS INSTITUCIONAIS",
+          "number": "1",
+          "href": "/servico/diagnosticos-institucionais"
+        },
+        {
+          "id": "2",
+          "title": "ELABORAÇÃO DE NORMAS",
+          "number": "2",
+          "href": "/servico/elaboracao-de-normas"
+        },
+        {
+          "id": "3",
+          "title": "ELABORAÇÃO DE PLANOS ESTRATÉGICOS",
+          "number": "3",
+          "href": "/servico/planos-estrategicos"
+        },
+        {
+          "id": "4",
+          "title": "FORMAÇÕES ESPECIALIZADAS",
+          "number": "4",
+          "href": "/servico/formacoes-especializadas"
+        },
+        {
+          "id": "5",
+          "title": "CONSULTORIA EM CONTRATAÇÃO PÚBLICA",
+          "number": "5",
+          "href": "/servico/contratacao-publica"
+        },
+        {
+          "id": "6",
+          "title": "CONSULTORIA EM MATÉRIA DE RECURSOS HUMANOS",
+          "number": "6",
+          "href": "/servico/recursos-humanos"
+        },
+        {
+          "id": "7",
+          "title": "CONSULTORIA JURÍDICA ESPECIALIZADA",
+          "number": "7",
+          "href": "/servico/consultoria-juridica"
+        }
+      ]
+    },
+    "buttons": {
+      "viewAllNews": "VER TODAS NOTÍCIAS"
+    }
+  },
+
+  "DiagnosticsServiceDetails7": {
+    "1": {
+      "id": "1",
+      "number": "1",
+      "title": "Elaboração de documentos",
+      "description": {
+        "1": "Elaboração de contratos de trabalhos;",
+        "2": "Elaboração de planos de carreira;",
+        "3": "Elaboração de descritivo de funções."
+      }
+    },
+    "2": {
+      "id": "2",
+      "number": "2",
+      "title": "Gestão do capital humano",
+      "description": {
+        "1": "Condução de processos de recrutamento;",
+        "2": "Gestão de contratos;",
+        "3": "Gestão de conflitos."
+      }
+    },
+    "3": {
+      "id": "3",
+      "number": "3",
+      "title": "Gestão formativa",
+      "description": {
+        "1": "Elaboração de planos de formação;",
+        "2": "Avaliação do impacto das formações;"
+      }
+    }
+  },
+  "itemsNews7": {
+    "1": {
+      "date": "18/04/2024",
+      "content": "Representando os interesses de vários credores no processo de falência da maior fábrica de malte do México",
+      "url": "/noticias/falencia-fabrica-malte"
+    },
+    "2": {
+      "date": "19/04/2024",
+      "content": "Novo acordo firmado com parceiros internacionais para expansão de serviços",
+      "url": "/noticias/acordo-expansao-servico"
+    },
+    "3": {
+      "date": "20/04/2024",
+      "content": "Lançamento de programa de mentoria para jovens advogados",
+      "url": "/noticias/programa-mentoria"
+    },
+    "4": {
+      "date": "21/04/2024",
+      "content": "Participação em conferência internacional sobre direito empresarial",
+      "url": "/noticias/conferencia-direito-empresarial"
+    }
+  },
+  "team": {
+    "title": "A Consullab está ansiosa para se apresentar à você",
+    "description": "Olhamos além da questão de hoje. Também gostamos de olhar para as oportunidades e desafios de amanhã. Para o futuro e para o seu ponto no horizonte. Fazemos isso com uma equipe de especialistas entusiasmados que possuem todo o conhecimento jurídico necessário no caminho para um futuro sustentável e de sucesso.",
+    "buttonText": "NOSSA EQUIPA",
+    "experiencedTeam": {
+      "title": "Uma equipa experiente e diversificada",
+      "description": "Contamos com mais de 20 anos de experiência entre consultores, advogados, economistas e gestores com domínio em diversas matérias"
+    },
+    "privateSection": {
+      "title": "Privado",
+      "description": "Quer se trate do fim do seu relacionamento ou de uma disputa sobre a resolução de um testamento, as questões jurídicas do direito pessoal e familiar e do direito sucessório podem ter um impacto profundo na sua vida pessoal. Além disso, muitas vezes são acompanhados de muitas emoções. Nossos especialistas experientes sabem disso melhor do que ninguém. Estamos felizes em ajudá-lo para que você possa olhar para o futuro com confiança."
+    },
+    "ourTeam": {
+      "title": "Nossa equipa",
+      "members": {
+        "name": "Alexandre Francisco",
+        "title": "Advogado"
+      }
+    }
+  },
+
+  "career": {
+    "title": "Carreira",
+    "intro": {
+      "description": "Temos orgulho de reunir pessoas extraordinárias para produzir resultados extraordinários. <guidelines>Gostaríamos de ter a oportunidade de conhecer candidatos interessados em se juntar a uma equipe com sólida reputação de excelência e inovação.</guidelines>",
+      "button": "VER OPORTUNIDADES DE EMPREGO"
+    },
+    "benefits": {
+      "title": "Nossos benefícios",
+      "subtitle": "Sinta-se bem para vir trabalhar connosco.",
+      "description": "Oferecemos um ambiente de trabalho excepcional e com grande oportunidade crescimento"
+    },
+    "offerings": {
+      "title": "Sobre o que oferecemos",
+      "items": [
+        {
+          "title": "ENVOLVIMENTO NA COMUNIDADE",
+          "number": "01"
+        },
+        {
+          "title": "PARTICIPAÇÃO EM PROJECTOS DESAFIANTES",
+          "number": "02"
+        },
+        {
+          "title": "CRESCIMENTO PROFISSIONAL",
+          "number": "03"
+        },
+        {
+          "title": "CRESCIMENTO PROFISSIONAL",
+          "number": "04"
+        }
+      ]
+    },
+    "opportunities": {
+      "title": "OPORTUNIDADE DE CARREIRA EM DESTAQUE",
+      "jobs": [
+        {
+          "title": "Auxiliar de contabilidade",
+          "link": "/equipa/carreira/uxiliar-de-contabilidade"
+        },
+        {
+          "title": "Auxiliar de contabilidade",
+          "link": "/equipa/carreira/uxiliar-de-contabilidade"
+        },
+        {
+          "title": "Auxiliar de contabilidade",
+          "link": "/equipa/carreira/uxiliar-de-contabilidade"
+        },
+        {
+          "title": "Auxiliar de contabilidade",
+          "link": "/equipa/carreira/uxiliar-de-contabilidade"
+        },
+        {
+          "title": "Auxiliar de contabilidade",
+          "link": "/equipa/carreira/uxiliar-de-contabilidade"
+        }
+      ]
+    }
+  },
+
+  "job_opportunities": {
+    "buttonText1": "VOLTAR PARA CARREIRA",
+    "title": "Auxiliar de contabilidade",
+    "mode": "Tempo inteiro, Presencial",
+
+    "paragraphs": [
+      {
+        "title": "No que você vai trabalhar?",
+        "paragraphs": "Uma das mudanças mais marcantes nas novas regras trabalhistas é a flexibilização das jornadas de trabalho. A legislação agora permite que empregadores e empregados negociem jornadas mais adaptadas às necessidades de ambos. Isso inclui a possibilidade de jornadas de trabalho reduzidas, semanas de trabalho comprimidas e a adoção de horários flexíveis, desde que respeitados os limites estabelecidos pela lei.<paragraph>Segundo especialistas, essa flexibilização pode beneficiar tanto as empresas quanto os trabalhadores, promovendo um ambiente de trabalho mais equilibrado e produtivo. No entanto, é essencial que essas negociações sejam formalizadas através de acordos coletivos ou individuais, para evitar conflitos futuros e garantir que os direitos dos trabalhadores sejam preservados.</paragraph>"
+      },
+      {
+        "title": "Sua função",
+        "paragraphs": "Uma das mudanças mais marcantes nas novas regras trabalhistas é a flexibilização das jornadas de trabalho. A legislação agora permite que empregadores e empregados negociem jornadas mais adaptadas às necessidades de ambos. Isso inclui a possibilidade de jornadas de trabalho reduzidas, semanas de trabalho comprimidas e a adoção de horários flexíveis, desde que respeitados os limites estabelecidos pela lei.<paragraph>Segundo especialistas, essa flexibilização pode beneficiar tanto as empresas quanto os trabalhadores, promovendo um ambiente de trabalho mais equilibrado e produtivo. No entanto, é essencial que essas negociações sejam formalizadas através de acordos coletivos ou individuais, para evitar conflitos futuros e garantir que os direitos dos trabalhadores sejam preservados.</paragraph>"
+      },
+      {
+        "title": "Requisitos",
+        "paragraphs": "Uma das mudanças mais marcantes nas novas regras trabalhistas é a flexibilização das jornadas de trabalho. A legislação agora permite que empregadores e empregados negociem jornadas mais adaptadas às necessidades de ambos. Isso inclui a possibilidade de jornadas de trabalho reduzidas, semanas de trabalho comprimidas e a adoção de horários flexíveis, desde que respeitados os limites estabelecidos pela lei.<paragraph>Segundo especialistas, essa flexibilização pode beneficiar tanto as empresas quanto os trabalhadores, promovendo um ambiente de trabalho mais equilibrado e produtivo. No entanto, é essencial que essas negociações sejam formalizadas através de acordos coletivos ou individuais, para evitar conflitos futuros e garantir que os direitos dos trabalhadores sejam preservados.</paragraph>"
+      },
+      {
+        "title": "O que oferecemos?",
+        "paragraphs": "Uma das mudanças mais marcantes nas novas regras trabalhistas é a flexibilização das jornadas de trabalho. A legislação agora permite que empregadores e empregados negociem jornadas mais adaptadas às necessidades de ambos. Isso inclui a possibilidade de jornadas de trabalho reduzidas, semanas de trabalho comprimidas e a adoção de horários flexíveis, desde que respeitados os limites estabelecidos pela lei.<paragraph>Segundo especialistas, essa flexibilização pode beneficiar tanto as empresas quanto os trabalhadores, promovendo um ambiente de trabalho mais equilibrado e produtivo. No entanto, é essencial que essas negociações sejam formalizadas através de acordos coletivos ou individuais, para evitar conflitos futuros e garantir que os direitos dos trabalhadores sejam preservados.</paragraph>"
+      }
+    ],
+
+    "ListOfferings": {
+      "title": "O que oferecemos?",
+      "description": "Nós nos concentramos em saúde, riqueza e fortalecimento de relacionamentos...",
+      "benefits": [
+        "Trabalho totalmente remoto com horários flexíveis",
+        "Salário competitivo",
+        "Oportunidade de se tornar coproprietário da cooperativa",
+        "Plano individual de desenvolvimento de carreira",
+        "Equipe amigável e cultura empresarial",
+        "Priorização da saúde mental e física no local de trabalho...",
+        "Fortalecendo relacionamentos para engenharia ao lado de colegas que prezam mentalidades de crescimento..."
+      ]
+    },
+    "buttonText2": "APLICAR-SE PARA VAGA"
+  },
+
+  "DetailsTeam": {
+    "buttonText": "Voltar para equipa",
+    "title": "Alexandre Francisco",
+    "description1": "Alexandre Francisco é consultor jurídico na Consullab, com mais de 15 anos de experiência no setor jurídico. Especialista em Direito Empresarial e Contratual, Alexandre se destaca por sua habilidade em desenvolver soluções jurídicas estratégicas para empresas de diversos segmentos. Ao longo de sua carreira, atuou em escritórios renomados e assessorou grandes corporações em questões relacionadas à governança corporativa, compliance, fusões e aquisições.",
+
+    "description2": "Alexandre é graduado em Direito pela Universidade XYZ e possui pós-graduação em Direito Empresarial pela Faculdade ABC. Além disso, participou de cursos de extensão sobre direito internacional e arbitragem. Reconhecido por seu profissionalismo e ética, ele é frequentemente convidado a palestrar em eventos sobre temas relacionados à inovação no Direito Empresarial.",
+
+    "description3": "Com seu compromisso em ajudar empresas a navegar com segurança pelas complexidades legais, Alexandre contribui significativamente para o sucesso dos clientes da Consullab.",
+    "expertise": "Expertise",
+    "expertise1": "REALIZAÇÃO DE DIAGNÓSTICOS INSTITUCIONAIS",
+    "expertise2": "ELABORAÇÃO DE PLANOS ESTRATÉGICOS",
+    "expertiseNumber1": "01",
+    "expertiseNumber2": "02"
+  },
+
+  "aboutUS": {
+    "title": "Nós somos <break>Consullab</break>",
+    "subtitle": "A nossa compania",
+    "description": "É uma empresa de direito angolano que actua no domínio da consultoria jurídica, financeira, fiscal, de uma forma geral, presta todo tipo de apoio numa modalidade a que denominamos de consultoria institucional para evidenciar a perspectiva integrada e multifacética da nossa actuação.",
+    "subtitle2": "A história",
+    "description2": "A Consullab surgiu da visão de estabelecer parcerias fortes e sustentáveis, que asseguram o desenvolvimento e crescimento das  instituições, com destaque para as empresas públicas, privadas e demais entidades. A Consullab foi construída com a crença de que o direito pode e deve ser uma ferramenta poderosa para o sucesso, e não um obstáculo a ser superado.",
+    "timeline": {
+      "timelineTitle": "Pessoas e projectos importam no desenvolvimento das instituições",
+
+      "2023": {
+        "year": "2023",
+        "description": "Começamos o nosso percurso no mundo da consultoria jurídico"
+      },
+      "2024_1": {
+        "year": "2024",
+        "description": "Integramos oficialmente o conjunto de empresas do Grupo Lab"
+      },
+      "2024_2": {
+        "year": "2024",
+        "description": "Introduzimos a formação no conjunto de trabalhos que prestamos"
+      }
+    },
+
+    "team_overview": {
+      "title": "Não se constrói <break> um império sozinho</break>",
+      "subtitle": "Reunimos um grupo extraordinário de pessoas, com capacidade e domínio em diversas matérias para construir uma empresa de excelência",
+      "paragraph1": "Ao complementar as habilidades uns dos outros, agimos com diligência e uma determinação silenciosa para elaborar argumentos convincentes que efetivamente resolvam situações críticas.",
+      "paragraph2": "Nossa estrutura única nos permite aproveitar a inclusão, a flexibilidade e a colaboração para desafiar as expectativas.",
+      "paragraph3": "Com nossos parceiros e equipe sênior sempre presentes, oferecemos experiência prática em todos os relacionamentos, com foco em proporcionar uma experiência verdadeiramente centrada no cliente.",
+      "button_text": "VER EQUIPA"
+    },
+
+    "teamCulture": {
+      "title": "Uma cultura de trabalho com valores fortes.",
+      "subtitle": "Os valores da nossa cultura moldam o nosso compromisso em fornecer serviços inigualáveis e com a excelência que se exige"
+    },
+    "topic": {
+      "topic1": {
+        "title": "Democracia",
+        "description": "Os nossos projectos são construídos de forma conjunta com os parceiros/clientes, numa perspectiva de diálogo permanente e livre."
+      },
+      "topic2": {
+        "title": "Transparência",
+        "description": "Os nossos projectos privilegiam soluções fundamentadas e justificáveis, não havendo dúvidas sobre a sua proveniência e eficiência."
+      },
+      "topic3": {
+        "title": "Progresso",
+        "description": "Acompanhamos os nossos parceiros/clientes e medimos o seu crescimento. As metas inicialmente determinadas são regularmente avaliadas, havendo uma forte preocupação com a sua efectivação. Preocupamo-nos com o crescimento individual dos funcionários sempre na perspectiva de crescimento colectivo e institucional."
+      },
+      "topic4": {
+        "title": "Inovação",
+        "description": "Aplicamos e garantimos o enquadramento das mais nobres e inovadoras técnicas ligadas à gestão do capital humano e não só."
+      }
+    },
+    "partners": {
+      "title": "Nossos parceiros",
+      "subtitle": "Os valores da nossa cultura moldam o nosso compromisso em fornecer serviços inigualáveis e com a excelência que se exige",
+      "testimonial": {
+        "partner_name": "Jorge <break> Miguel</break>",
+        "partner_role": "Parceiro",
+        "quote": "Acreditamos que o verdadeiro valor de uma consultoria jurídica está na capacidade de antecipar problemas e criar estratégias que protejam e impulsionem os negócios dos nossos clientes."
+      }
+    }
+  },
+
+  "blog": {
+    "readArticle": "LER ARTIGO",
+    "title": "ÚLTIMAS NOTÍCIAS",
+    "titleMessage": "Um case de sucesso entre várias empresas do mercado jurídico",
+    "swipeToSeeMore": "Deslize pra ver mais",
+    "titleNews": "NOTÍCIAS",
+    "loadMore": "CARREGAR MAIS",
+    "newLaborRules": "Novas Regras Trabalhistas Entram em Vigor e Impactam Relações de Trabalho",
+    "articleDate": "28 de Janeiro de 2024"
+  },
+
+  "DetailsBlog": {
+    "button_text": "VOLTAR PARA AS NOTÍCIAS",
+    "title": "Novas Regras Trabalhistas Entram em Vigor e Impactam Relações de Trabalho",
+    "date": "28 de Janeiro de 2024",
+    "article_intro": "O cenário trabalhista brasileiro passou por mudanças significativas com a entrada em vigor de um novo conjunto de regras que promete transformar as relações de trabalho no país.",
+    "paragraphs": [
+      "Uma das mudanças mais marcantes nas novas regras trabalhistas é a flexibilização das jornadas de trabalho. A legislação agora permite que empregadores e empregados negociem jornadas mais adaptadas às necessidades de ambos. Isso inclui a possibilidade de jornadas de trabalho reduzidas, semanas de trabalho comprimidas e a adoção de horários flexíveis, desde que respeitados os limites estabelecidos pela lei.",
+      "Segundo especialistas, essa flexibilização pode beneficiar tanto as empresas quanto os trabalhadores, promovendo um ambiente de trabalho mais equilibrado e produtivo. No entanto, é essencial que essas negociações sejam formalizadas através de acordos coletivos ou individuais, para evitar conflitos futuros e garantir que os direitos dos trabalhadores sejam preservados.",
+      "As novas diretrizes também trouxeram mudanças nos direitos de férias dos trabalhadores. Agora, as férias podem ser divididas em até três períodos, sendo que um deles deve ter, no mínimo, 14 dias corridos. Além disso, o empregado tem a possibilidade de \"vender\" até 1/3 do período de férias, prática que já era comum, mas que agora está mais claramente regulamentada.",
+      "Essa alteração visa proporcionar maior flexibilidade para os trabalhadores, permitindo que eles possam desfrutar de períodos de descanso em diferentes momentos do ano. Para as empresas, a mudança pode facilitar o gerenciamento de ausências e a manutenção da produtividade.",
+      "Com o crescimento do trabalho remoto, especialmente após a pandemia, as novas regras trabalhistas incluem uma regulamentação mais clara para o teletrabalho. Agora, as empresas precisam formalizar o regime de teletrabalho por escrito, estabelecendo as condições de trabalho, as responsabilidades de cada parte e a forma de controle da jornada.",
+      "Além disso, as regras também preveem que os custos relacionados ao teletrabalho, como internet, energia e equipamentos, devem ser negociados entre empregador e empregado. A regulamentação busca oferecer segurança jurídica para ambas as partes e evitar disputas que possam surgir desse novo modelo de trabalho.",
+      "As mudanças nas regras trabalhistas exigem uma adaptação imediata por parte das empresas, que precisam revisar seus contratos, políticas internas e práticas de gestão para se adequarem às novas exigências. Especialistas alertam que a falta de conformidade com as novas regras pode resultar em penalidades severas, incluindo multas e processos trabalhistas.",
+      "Por outro lado, os empregados também devem estar atentos às novas disposições, entendendo seus direitos e as possibilidades que agora estão ao seu alcance. O conhecimento e a aplicação correta dessas novas regras são essenciais para evitar conflitos e garantir uma relação de trabalho saudável e produtiva."
+    ],
+    "author": "Escrito e publicado por",
+    "author_name": "Helton Faria",
+    "share_article": "Partilhar artigo",
+    "copy_link": "Copiar link",
+    "copied": "Copiado!",
+    "read_article": "LER ARTIGO",
+    "all_news": "TODAS AS NOTÍCIAS",
+    "card_description": "José-Manuel García Represa é autor de capítulo no livro da Câmara de Comércio Internacional 'Navegando pelos novos conteúdos da política pública internacional'"
+  },
+
+  "privacyPolicy": {
+    "title": "Políticas de privacidade",
+    "intro": "Este Aviso de Privacidade (“Aviso”) descreve como a LGC Consulting coleta e usa seus dados Dados pessoais de acordo com o regulamento Geral de Proteção de Dados e outras informações aplicáveis leis de proteção de dados e privacidade. Ele conta você o que Dados Pessoais a LGC Consulting coleta, por que precisamos disso, como o usamos e quais proteções estão em vigor para manter é seguro.",
+    "accordion": [
+      {
+        "title": "Controlador de dados",
+        "content": "A LGC Consulting é a Controladora de Dados em relação aos seus Dados Pessoais e está comprometida em proteger os direitos de privacidade dos indivíduos, incluindo os seus direitos."
+      },
+      {
+        "title": "Coleta de Informações",
+        "content": "Não coletamos informações pessoais automaticamente. Dados como nome, e-mail e número de telefone, fornecidos pelos visitantes através de formulários de contato, são utilizados exclusivamente para fins de comunicação."
+      },
+      {
+        "title": "Uso das Informações",
+        "content": "As informações pessoais enviadas serão usadas exclusivamente para responder a perguntas e fornecer informações solicitadas. Não compartilhamos esses dados com terceiros."
+      },
+      {
+        "title": "Cookies e Tecnologias de Rastreamento",
+        "content": "Utilizamos cookies para melhorar a experiência de navegação e personalizar o conteúdo. Ao continuar navegando, você concorda com o uso de cookies."
+      },
+      {
+        "title": "Links para Sites de Terceiros",
+        "content": "Este site pode conter links para outros sites. Não nos responsabilizamos pelo conteúdo ou práticas de privacidade de sites externos."
+      },
+      {
+        "title": "Contato",
+        "content": "Para mais informações sobre nossa política de privacidade, entre em contato através do e-mail geral@consullab.co.ao."
+      }
+    ]
+  },
+  "TermsConditions": {
+    "title": "Termos e condições",
+    "intro": "Este Aviso de Privacidade (“Aviso”) descreve como a LGC Consulting coleta e usa seus dados Dados pessoais de acordo com o regulamento Geral de Proteção de Dados e outras informações aplicáveis leis de proteção de dados e privacidade. Ele conta você o que Dados Pessoais a LGC Consulting coleta, por que precisamos disso, como o usamos e quais proteções estão em vigor para manter é seguro.",
+    "accordion": [
+      {
+        "title": "Uso do Conteúdo",
+        "content": "O conteúdo deste site é fornecido para fins informativos sobre a [Nome da Empresa]. É proibida a reprodução de qualquer material sem permissão prévia."
+      },
+      {
+        "title": "Limitação de Responsabilidade",
+        "content": "Embora envidemos esforços para manter as informações precisas, não garantimos a precisão ou integridade do conteúdo do site e não somos responsáveis por qualquer dano decorrente do uso das informações fornecidas."
+      },
+      {
+        "title": "Alterações",
+        "content": "A Consullab reserva-se o direito de alterar estes Termos de Uso a qualquer momento, sem aviso prévio. Recomenda-se que os visitantes revisem os termos periodicamente."
+      },
+      {
+        "title": "Contato",
+        "content": "Para dúvidas sobre estes Termos de Uso, entre em contato pelo e-mail geral@consullab.co.ao."
+      }
+    ]
+  },
+  "Contacts": {
+    "title": "Contacto",
+    "subtitle": "REDES SOCIAIS",
+    "location": "Município de Luanda, Distrito Urbano e Bairro Ingombota, Rua Major Kanhangulo, Edifício N.° 101."
+  },
+  "serviceNotFound": {
+    "title": "Serviço não encontrado",
+    "description": "Desculpe, não conseguimos encontrar o serviço que você está procurando. Ele pode ter sido movido ou não existe mais.",
+    "backToServices": "Voltar para todos os serviços"
+  },
+  "Navigation": {
+    "home": "Início",
+    "services": "Serviços",
+    "team": "Equipa",
+    "about": "Sobre Nós",
+    "blog": "Blog",
+    "contact": "Contacto"
+  },
+  "Header": {
+    "phone": "+244 931 931 182",
+    "email": "geral@consullab.co.ao",
+    "logoAlt": "Logo da Consullab"
+  },
+  "Hero": {
+    "title": "Pessoas e projectos importam no desenvolvimento das instituições",
+    "subtitle": "Pretendemos estabelecer parcerias fortes e sustentáveis, que asseguram o crescimento das instituições."
+  },
+  "About": {
+    "title": "Sobre nós",
+    "description": "A Consullab é uma empresa de direito angolano que actua no domínio da consultoria jurídica, financeira, fiscal, prestando todo auxilio, numa modalidade a que denominamos de consultoria institucional para evidenciar a perspectiva integrada e multifacética da sua actuação.",
+    "valueTitle1": "Transparência",
+    "valueDesc1": "Os nossos projectos privilegiam soluções fundamentadas e justificáveis, não havendo dúvidas sobre a sua proveniência e eficiência",
+    "valueTitle2": "Democracia",
+    "valueDesc2": "Os nossos projectos são construídos de forma conjunta com os parceiros/clientes, numa perspectiva de diálogo permanente e livre",
+    "valueTitle3": "Progresso",
+    "valueDesc3": "Acompanhamos os nossos parceiros e medimos o seu crescimento. As metas inicialmente determinadas são regularmente avaliadas, havendo uma forte preocupação com a sua efectivação."
+  },
+  "Stats": {
+    "diplomas": "Diplomas",
+    "diplomasDesc": "elaborados, entre leis, decretos e regulamentos.",
+    "pareceres": "Pareceres",
+    "pareceresDesc": "emitidos sobre uma quantidade significativa de casos.",
+    "formacoes": "Formações",
+    "formacoesDesc": "capacitamos muitos quadros em diversas matérias"
+  },
+  "Services": {
+    "title": "Nossos serviços",
+    "subtitle": "Actuamos nas áreas mais complexas do direito, oferecendo serviços de diversas naturezas.",
+    "service1": "Realização de diagnósticos Institucionais",
+    "service2": "Consultoria em Contratação Pública",
+    "service3": "Elaboração de Planos Estratégicos",
+    "service4": "Consultoria Jurídica Especializada",
+    "service5": "Elaboração de normas",
+    "service6": "Consultoria em Matéria de Recursos Humanos",
+    "service7": "Formações especializadas"
+  },
+  "Team": {
+    "title": "Nossa equipa",
+    "subtitle": "Encarnando excelência, profissionalismo, confiabilidade e criatividade, temos uma equipa com uma ampla gama de especializações.",
+    "description": "Na Consullab, acreditamos que o sucesso de nossos clientes começa com a força e a excelência de nossa equipe. Composta por advogados, consultores, economistas e gestores altamente qualificados e especialistas em diversas áreas."
+  },
+  "Blog": {
+    "title": "Nosso blog de notícias",
+    "subtitle": "As ultimas noticias ligadas a Consullab"
+  },
+  "Footer": {
+    "rights": "© 2024 SAGA Tech Service.",
+    "privacyPolicy": "Políticas de Privacidade",
+    "terms": "Termos e Condições"
+  },
+
+  "Metadata": {
+    "defaultTitle": "Consullab | Consultoria Jurídica Estratégica em Angola",
+    "defaultDescription": "Soluções jurídicas inovadoras e personalizadas para instituições em Angola. Transformamos desafios legais em oportunidades de crescimento.",
+    "ogImageAlt": "Consullab - Excelência em Consultoria Jurídica e Institucional",
+    "defaultKeywords": "consultoria jurídica angola,direito empresarial,soluções legais,advogados angola,consultoria institucional,direito corporativo",
+    "homeTitle": "Consullab | Pessoas e Projetos que Transformam Instituições",
+    "homeDescription": "Potencializamos o desenvolvimento institucional através de consultoria jurídica estratégica. Expertise, inovação e resultados concretos para sua empresa.",
+    "servicesTitle": "Soluções Jurídicas Especializadas",
+    "servicesDescription": "Navigamos nas áreas mais complexas do direito, oferecendo serviços personalizados em consultoria jurídica, contratação pública e desenvolvimento normativo.",
+    "aboutTitle": "Nossa História, Nossa Missão",
+    "aboutDescription": "Descubra como a Consullab se tornou referência em consultoria jurídica em Angola, transformando desafios legais em oportunidades de crescimento.",
+    "teamTitle": "Especialistas em Direito e Estratégia",
+    "teamDescription": "Conheça nossa equipe multidisciplinar de advogados e consultores certificados, especializados nas mais diversas áreas do direito corporativo.",
+    "blogTitle": "Insights Jurídicos e Empresariais",
+    "blogDescription": "Acompanhe análises especializadas, tendências e artigos que conectam direito, estratégia e desenvolvimento institucional em Angola.",
+    "careersTitle": "Faça Parte da Nossa Equipe",
+    "careersDescription": "Explore oportunidades de crescimento profissional na Consullab. Junte-se a um time que transforma o cenário jurídico angolano.",
+    "contactTitle": "Conecte-se com Especialistas",
+    "contactDescription": "Entre em contato e descubra como podemos transformar os desafios jurídicos da sua instituição em vantagens competitivas.",
+    "privacyPolicyTitle": "Compromisso com a Proteção de Dados",
+    "privacyPolicyDescription": "Transparência no tratamento de dados pessoais: nosso compromisso ético com a privacidade e segurança da informação.",
+    "privacyPolicyKeywords": [
+      "política de privacidade",
+      "proteção de dados",
+      "segurança da informação",
+      "LGPD Angola"
+    ],
+    "termsConditionsTitle": "Termos de Uso e Responsabilidade",
+    "termsConditionsDescription": "Condições claras que regem nossa relação, garantindo transparência, ética e segurança jurídica para nossos clientes.",
+    "termsConditionsKeywords": [
+      "termos de uso",
+      "condições contratuais",
+      "responsabilidade legal",
+      "consullab segurança"
+    ]
+  },
+
+  "pathnames": {
+    "services": "servicos",
+    "team": {
+      "team": "equipa",
+      "id": "nossa-equipa",
+      "careers": "carreiras"
+    },
+    "blog": "blog",
+    "contact": "contact",
+    "about-us": "sobre-nos",
+    "termsConditions": "termos-e-condicoes",
+    "privacyPolicy": "politicas-de-privacidade"
+  }
+}

@@ -1,0 +1,1465 @@
+{
+  "HomePage": {
+    "heroSection": {
+      "title": "People and projects matter in the development of <b>institutions</b>",
+      "description": "We aim to establish strong and sustainable partnerships that ensure the growth of institutions.",
+      "translatedTitle": "{t('title')}",
+      "aboutLink": "{t('about')}"
+    },
+    "bannerSection": {
+      "backgroundImage": "Section.src",
+      "logo": {
+        "src": "Logo",
+        "alt": "Consullab Logo",
+        "width": 72,
+        "height": 34
+      },
+      "title": "Our certified lawyers",
+      "description": "A team certified by prestigious institutions"
+    },
+    "sliderSection": {
+      "images": [
+        "Slider8",
+        "Slider3",
+        "Slider4",
+        "Slider5",
+        "Slider6",
+        "Slider7",
+        "Slider1"
+      ]
+    },
+    "aboutSection": {
+      "backgroundImage": "TeamConsullab.src",
+      "title": "CONSULLAB",
+      "subtitle": "About us",
+      "description1": "Consullab is an Angolan law firm that operates in the field of legal, financial, and tax consulting, providing all assistance in a modality we call institutional consulting to highlight the integrated and multifaceted perspective of its operations.",
+
+      "description2": "We meticulously analyze each situation to offer the best legal solutions, focusing on practical and efficient results."
+    },
+    "valuesSection": {
+      "values1": {
+        "icon": "FiEye",
+        "title": "Transparency",
+        "description": "Our projects prioritize well-founded and justifiable solutions, leaving no doubts about their origin and efficiency"
+      },
+      "values2": {
+        "icon": "FiUsers",
+        "title": "Democracy",
+        "description": "Our projects are built jointly with partners/clients, in a perspective of permanent and free dialogue"
+      },
+      "values3": {
+        "icon": "FiBarChart",
+        "title": "Progress",
+        "description": "We accompany our partners and measure their growth. The initially determined goals are regularly evaluated, with a strong concern for their effectiveness."
+      }
+    },
+    "statsSection": {
+      "title": "The consultancy",
+      "description": "We understand that each client is unique, and that's why our approach is always personalized. We meticulously analyze each situation to offer the best legal solutions, focusing on practical and efficient results. Our commitment is to the success and satisfaction of our clients, ensuring that their legal issues are treated with due attention and professionalism.",
+      "stats1": {
+        "number": "+60",
+        "title": "Opinions",
+        "description": "issued on a significant number of cases."
+      },
+      "stats2": {
+        "number": "+100",
+        "title": "Training",
+        "description": "we have trained many professionals in various subjects"
+      },
+      "stats3": {
+        "number": "+30",
+        "title": "Diplomas",
+        "description": "drafted, including laws, decrees, and regulations."
+      },
+
+      "card": {
+        "title": "ABOUT US",
+        "description": "History and competencies of our consultancy"
+      }
+    },
+    "servicesSection": {
+      "title": "Our services",
+      "subtitle": "We operate in the most complex areas of law, offering services of various natures.",
+      "titleService": "Services",
+      "noServicesMessage": "No services found",
+      "services1": {
+        "title": "CONDUCTING INSTITUTIONAL DIAGNOSTICS",
+        "number": "01"
+      },
+      "services2": {
+        "title": "DEVELOPMENT OF STRATEGIC PLANS",
+        "number": "02"
+      },
+      "services3": {
+        "title": "PUBLIC PROCUREMENT CONSULTING",
+        "number": "03"
+      },
+      "services4": {
+        "title": "SPECIALIZED LEGAL CONSULTING",
+        "number": "04"
+      },
+      "services5": {
+        "title": "DRAFTING OF REGULATIONS",
+        "number": "05"
+      },
+      "services6": {
+        "title": "SPECIALIZED TRAINING",
+        "number": "06"
+      },
+      "services7": {
+        "title": "HUMAN RESOURCES CONSULTING",
+        "number": "07"
+      }
+    },
+    "quoteSection": {
+      "quote": "At Consullab, we believe that transparency is the foundation of every relationship of trust. Our commitment is to be clear, honest, and direct with our clients, so they always know where they are and where we are going together.",
+      "description": "We believe that the true value of legal consulting lies in the ability to anticipate problems and create strategies that protect and boost our clients' businesses."
+    },
+    "ceoSection": {
+      "image": {
+        "src": "CEO",
+        "alt": "Consullab CEO"
+      },
+      "name": "Jorge Sampaio",
+      "title": "CEO & Founder of Consullab office"
+    },
+    "teamSection": {
+      "title": "Our team",
+      "subtitle": "Embodying excellence, professionalism, reliability, and creativity, we have a team with a wide range of specializations.",
+      "description1": "At Consullab, we believe that our clients' success begins with the strength and excellence of our team. Composed of highly qualified lawyers, consultants, economists, and managers who are specialists in various areas. Our team is the foundation that supports every service we offer.",
+      "description2": "We value collaboration in our team, believing that the best solutions emerge when brilliant minds work together. Our integrated approach allows us to consider all facets of a legal problem, offering more complete and robust solutions.",
+      "cta": "Meet the entire team"
+    },
+    "blogSection": {
+      "title": "Our news blog",
+      "subtitle": "The latest news related to Consullab",
+      "news1": {
+        "date": "18/04/2024",
+        "content": "Three recent legislative changes"
+      },
+      "news2": {
+        "date": "18/04/2024",
+        "content": "Three recent legislative changes"
+      },
+      "card": {
+        "title": "BLOG",
+        "description": "A sea of news to optimize your knowledge"
+      },
+      "image": {
+        "src": "Blog",
+        "alt": "Consullab blog"
+      }
+    }
+  },
+
+  "header": {
+    "contact": {
+      "phone": "+244 931 931 182",
+      "email": "geral@consullab.co.ao"
+    },
+    "menu": {
+      "home": "Home",
+      "services": {
+        "label": "Services",
+        "description": "We prioritize the goals of each institution.",
+        "sections": {
+          "title": "OUR SERVICES",
+          "items": {
+            "diagnostics": "Institutional Diagnostics",
+            "public_contracting": "Public Procurement Consulting",
+            "strategic_plans": "Strategic Planning",
+            "legal_consulting": "Specialized Legal Consulting",
+            "standards_development": "Standards Development",
+            "specialized_training": "Specialized Trainings",
+            "hr_consulting": "Human Resources Consulting"
+          }
+        }
+      },
+      "team": {
+        "label": "Team",
+        "description": "A multifunctional organization ready to solve your problem.",
+        "sections": {
+          "title": "TEAM",
+          "items": {
+            "team_overview": "Team Overview",
+            "careers": "Careers"
+          }
+        }
+      },
+      "about_us": "About Us",
+      "blog": "Blog",
+      "languages": {
+        "label": "Language",
+        "options": {
+          "pt": "Portuguese",
+          "en": "English"
+        }
+      }
+    }
+  },
+
+  "footer": {
+    "menu": {
+      "title": "Menu",
+      "home": "Home",
+      "services": "Services",
+      "about": "About",
+      "blog": "Blog",
+      "contact": "Contact"
+    },
+    "specialization": {
+      "title": "Specialization",
+      "publicConsulting": "Public contracting consultancy",
+      "specializedConsulting": "Specialized consultancy",
+      "legalDrafting": "Legal drafting",
+      "training": "Training"
+    },
+    "contact": {
+      "title": "Contact",
+      "phone": "+244 933 692 481",
+      "email": "geral@consullab.co.ao",
+      "facebook": "Facebook",
+      "linkedin": "LinkedIn"
+    },
+    "legal": {
+      "title": "Legal",
+      "privacyPolicy": "Privacy Policy",
+      "termsConditions": "Terms and Conditions"
+    },
+    "allRightsReserved": "All rights reserved.",
+    "developedBy": "Developed by © 2024 SAGA Tech Service."
+  },
+
+  "services": {
+    "title": "SERVICES",
+    "subtitle": "We prioritize the objectives of each institution",
+    "description": "Consullab operates in various areas of law, providing services at national and international levels",
+    "imageAlt": "Consullab Services",
+    "listTitle": "OUR SERVICES"
+  },
+
+  "servicesList": {
+    "1": {
+      "id": "1",
+      "title": "CONDUCTING INSTITUTIONAL DIAGNOSTICS",
+      "href": "/servico/institutional-diagnostics"
+    },
+    "2": {
+      "id": "2",
+      "title": "DEVELOPMENT OF REGULATIONS",
+      "href": "/servico/regulation-development"
+    },
+    "3": {
+      "id": "3",
+      "title": "DEVELOPMENT OF STRATEGIC PLANS",
+      "href": "/servico/strategic-plans"
+    },
+    "4": {
+      "id": "4",
+      "title": "SPECIALIZED TRAINING",
+      "href": "/servico/specialized-training"
+    },
+    "5": {
+      "id": "5",
+      "title": "PUBLIC PROCUREMENT CONSULTING",
+      "href": "/servico/public-procurement"
+    },
+    "6": {
+      "id": "6",
+      "title": "HUMAN RESOURCES CONSULTING",
+      "href": "/servico/consultoria-em-materia-de-recursos-humanos"
+    },
+    "7": {
+      "id": "7",
+      "title": "SPECIALIZED LEGAL CONSULTING",
+      "href": "/servico/legal-consulting"
+    }
+  },
+
+  "servicesDetails1": {
+    "breadcrumb": {
+      "services": "SERVICES"
+    },
+    "diagnostics": {
+      "title": "Conducting Institutional Diagnostics",
+      "description": "All construction and planning of an institution's activities requires conducting in-depth diagnostics to determine the real situation of the institution in order to create solutions for real problems that are more appropriate as they are based on real surveys of the organization's situation.",
+      "descriptionLabel": "Description",
+      "areasLabel": "Areas of focus",
+      "areasDescription": "The institutional diagnosis covers various areas of work"
+    },
+    "news": {
+      "title": "Service News",
+      "ViewAllNews": "VIEW ALL NEWS",
+      "BackToBegin": "BACK"
+    },
+    "serviceList": {
+      "title": "OUR SERVICES",
+      "items": [
+        {
+          "id": "1",
+          "title": "CONDUCTING INSTITUTIONAL DIAGNOSTICS",
+          "number": "1",
+          "href": "/service/institutional-diagnostics"
+        },
+        {
+          "id": "2",
+          "title": "DEVELOPMENT OF REGULATIONS",
+          "number": "2",
+          "href": "/service/regulation-development"
+        },
+        {
+          "id": "3",
+          "title": "DEVELOPMENT OF STRATEGIC PLANS",
+          "number": "3",
+          "href": "/service/strategic-plans"
+        },
+        {
+          "id": "4",
+          "title": "SPECIALIZED TRAINING",
+          "number": "4",
+          "href": "/service/specialized-training"
+        },
+        {
+          "id": "5",
+          "title": "PUBLIC PROCUREMENT CONSULTING",
+          "number": "5",
+          "href": "/service/public-procurement"
+        },
+        {
+          "id": "6",
+          "title": "HUMAN RESOURCES CONSULTING",
+          "number": "6",
+          "href": "/service/consultoria-em-materia-de-recursos-humanos"
+        },
+        {
+          "id": "7",
+          "title": "SPECIALIZED LEGAL CONSULTING",
+          "number": "7",
+          "href": "/service/legal-consulting"
+        }
+      ]
+    },
+    "buttons": {
+      "viewAllNews": "VIEW ALL NEWS"
+    }
+  },
+
+  "DiagnosticsServiceDetails1": {
+    "1": {
+      "id": "1",
+      "number": "1",
+      "title": "Normative diagnosis",
+      "description": {
+        "1": "Identification of existing regulations and norms in the institution;",
+        "2": "Analysis of the practical application of current norms and regulations;",
+        "3": "Identification of regulatory gaps in the institution."
+      }
+    },
+    "2": {
+      "id": "2",
+      "number": "2",
+      "title": "Legal diagnosis",
+      "description": {
+        "1": "Survey of data from the institution's legal processes;",
+        "2": "Identification of the main legal documents that are processed in the institution;",
+        "3": "Identification of the legal regime applicable to the institution."
+      }
+    },
+    "3": {
+      "id": "3",
+      "number": "3",
+      "title": "Training diagnosis",
+      "description": {
+        "1": "Identification of the employees' training framework;",
+        "2": "Identification of employees' training needs."
+      }
+    },
+    "4": {
+      "id": "4",
+      "number": "4",
+      "title": "Archive diagnosis",
+      "description": {
+        "1": "Survey of the main documents processed in the institution;",
+        "2": "Identification of the organization method for the institution's archives."
+      }
+    }
+  },
+
+  "itemsNews1": {
+    "1": {
+      "date": "04/18/2024",
+      "content": "Representing the interests of various creditors in the bankruptcy process of Mexico's largest malt factory",
+      "url": "/news/malt-factory-bankruptcy"
+    },
+    "2": {
+      "date": "04/19/2024",
+      "content": "New agreement signed with international partners for service expansion",
+      "url": "/news/service-expansion-agreement"
+    },
+    "3": {
+      "date": "04/20/2024",
+      "content": "Launch of mentoring program for young lawyers",
+      "url": "/news/mentoring-program"
+    },
+    "4": {
+      "date": "04/21/2024",
+      "content": "Participation in international conference on business law",
+      "url": "/news/business-law-conference"
+    }
+  },
+
+  "servicesDetails2": {
+    "breadcrumb": {
+      "services": "SERVICES"
+    },
+    "diagnostics": {
+      "title": "Development of Strategic Plans",
+      "description": "All construction and planning of an institution's activities requires in-depth diagnostics to determine the actual situation of the institution in order to create solutions for real and more appropriate problems based on real assessments of the organization's situation.",
+      "descriptionLabel": "Description",
+      "areasLabel": "Areas of Focus",
+      "areasDescription": "The institutional diagnostic covers various areas of work"
+    },
+    "news": {
+      "title": "Service News",
+      "ViewAllNews": "VIEW ALL NEWS",
+      "BackToBegin": "BACK TO BEGINNING"
+    },
+    "serviceList": {
+      "title": "OUR SERVICES",
+      "items": [
+        {
+          "id": "1",
+          "title": "INSTITUTIONAL DIAGNOSTICS",
+          "number": "1",
+          "href": "/servico/diagnosticos-institucionais"
+        },
+        {
+          "id": "2",
+          "title": "DEVELOPMENT OF STANDARDS",
+          "number": "2",
+          "href": "/servico/elaboracao-de-normas"
+        },
+        {
+          "id": "3",
+          "title": "DEVELOPMENT OF STRATEGIC PLANS",
+          "number": "3",
+          "href": "/servico/planos-estrategicos"
+        },
+        {
+          "id": "4",
+          "title": "SPECIALIZED TRAININGS",
+          "number": "4",
+          "href": "/servico/formacoes-especializadas"
+        },
+        {
+          "id": "5",
+          "title": "CONSULTANCY IN PUBLIC CONTRACTING",
+          "number": "5",
+          "href": "/servico/contratacao-publica"
+        },
+        {
+          "id": "6",
+          "title": "CONSULTANCY IN HUMAN RESOURCES",
+          "number": "6",
+          "href": "/servico/recursos-humanos"
+        },
+        {
+          "id": "7",
+          "title": "SPECIALIZED LEGAL CONSULTANCY",
+          "number": "7",
+          "href": "/servico/consultoria-juridica"
+        }
+      ]
+    },
+    "buttons": {
+      "viewAllNews": "VIEW ALL NEWS"
+    }
+  },
+  "DiagnosticsServiceDetails2": {
+    "1": {
+      "id": "1",
+      "number": "1",
+      "title": "Development of strategic plans",
+      "description": {
+        "1": "Analysis and identification of new markets;",
+        "2": "Creation of medium and long-term objectives;"
+      }
+    },
+    "2": {
+      "id": "2",
+      "number": "2",
+      "title": "Development of operational plans",
+      "description": {
+        "1": "Creation of institutional action mechanisms;",
+        "2": "Structuring of the operational area;"
+      }
+    }
+  },
+  "itemsNews2": {
+    "1": {
+      "date": "18/04/2024",
+      "content": "Representing the interests of various creditors in the bankruptcy proceedings of the largest malt factory in Mexico",
+      "url": "/noticias/falencia-fabrica-malte"
+    },
+    "2": {
+      "date": "19/04/2024",
+      "content": "New agreement signed with international partners for service expansion",
+      "url": "/noticias/acordo-expansao-servico"
+    },
+    "3": {
+      "date": "20/04/2024",
+      "content": "Launch of mentoring program for young lawyers",
+      "url": "/noticias/programa-mentoria"
+    },
+    "4": {
+      "date": "21/04/2024",
+      "content": "Participation in an international conference on business law",
+      "url": "/noticias/conferencia-direito-empresarial"
+    }
+  },
+
+  "servicesDetails3": {
+    "breadcrumb": {
+      "services": "SERVICES"
+    },
+    "diagnostics": {
+      "title": "Public Procurement Consulting",
+      "description": "We operate in all areas of public procurement, assisting public institutions in the acquisition of goods and services, as well as the concession of public services or public domain goods.",
+      "descriptionLabel": "Description",
+      "areasLabel": "Areas of focus",
+      "areasDescription": "Public Procurement Consulting covers various areas of work"
+    },
+    "news": {
+      "title": "Service News",
+      "ViewAllNews": "VIEW ALL NEWS",
+      "BackToBegin": "BACK TO START"
+    },
+    "serviceList": {
+      "title": "OUR SERVICES",
+      "items": [
+        {
+          "id": "1",
+          "title": "CONDUCTING INSTITUTIONAL DIAGNOSTICS",
+          "number": "1",
+          "href": "/service/institutional-diagnostics"
+        },
+        {
+          "id": "2",
+          "title": "DEVELOPMENT OF REGULATIONS",
+          "number": "2",
+          "href": "/service/regulation-development"
+        },
+        {
+          "id": "3",
+          "title": "DEVELOPMENT OF STRATEGIC PLANS",
+          "number": "3",
+          "href": "/service/strategic-plans"
+        },
+        {
+          "id": "4",
+          "title": "SPECIALIZED TRAINING",
+          "number": "4",
+          "href": "/service/specialized-training"
+        },
+        {
+          "id": "5",
+          "title": "PUBLIC PROCUREMENT CONSULTING",
+          "number": "5",
+          "href": "/service/public-procurement"
+        },
+        {
+          "id": "6",
+          "title": "HUMAN RESOURCES CONSULTING",
+          "number": "6",
+          "href": "/service/consultoria-em-materia-de-recursos-humanos"
+        },
+        {
+          "id": "7",
+          "title": "SPECIALIZED LEGAL CONSULTING",
+          "number": "7",
+          "href": "/service/legal-consulting"
+        }
+      ]
+    },
+    "buttons": {
+      "viewAllNews": "VIEW ALL NEWS"
+    }
+  },
+  "DiagnosticsServiceDetails3": {
+    "1": {
+      "id": "1",
+      "number": "1",
+      "title": "Conducting Studies",
+      "description": {
+        "1": "Identification of the institution's acquisition needs;",
+        "2": "Market studies;",
+        "3": "Preparation of terms of reference."
+      }
+    },
+    "2": {
+      "id": "2",
+      "number": "2",
+      "title": "Conducting Public Procurement Procedures",
+      "description": {
+        "1": "Preparation of procedural documents;",
+        "2": "Analysis and evaluation of proposals;",
+        "3": "Responses to administrative and judicial challenges."
+      }
+    },
+    "3": {
+      "id": "3",
+      "number": "3",
+      "title": "Concessions",
+      "description": {
+        "1": "Structuring and conducting public service concessions;",
+        "2": "Structuring and conducting concessions of public domain goods;",
+        "3": "Structuring and conducting procedures for public-private partnerships."
+      }
+    }
+  },
+  "itemsNews3": {
+    "1": {
+      "date": "04/18/2024",
+      "content": "Representing the interests of various creditors in the bankruptcy process of Mexico's largest malt factory",
+      "url": "/news/malt-factory-bankruptcy"
+    },
+    "2": {
+      "date": "04/19/2024",
+      "content": "New agreement signed with international partners for service expansion",
+      "url": "/news/service-expansion-agreement"
+    },
+    "3": {
+      "date": "04/20/2024",
+      "content": "Launch of mentoring program for young lawyers",
+      "url": "/news/mentoring-program"
+    },
+    "4": {
+      "date": "04/21/2024",
+      "content": "Participation in international conference on business law",
+      "url": "/news/business-law-conference"
+    }
+  },
+
+  "servicesDetails4": {
+    "breadcrumb": {
+      "services": "SERVICES"
+    },
+    "diagnostics": {
+      "title": "Specialized Legal Consulting",
+      "description": "We operate in all legal domains, providing all necessary assistance in various areas of law.",
+      "descriptionLabel": "Description",
+      "areasLabel": "Areas of Focus",
+      "areasDescription": "The institutional diagnosis covers various areas of work."
+    },
+    "news": {
+      "title": "Service News",
+      "ViewAllNews": "VIEW ALL NEWS",
+      "BackToBegin": "BACK TO BEGINNING"
+    },
+    "serviceList": {
+      "title": "OUR SERVICES",
+      "items": [
+        {
+          "id": "1",
+          "title": "CONDUCTING INSTITUTIONAL DIAGNOSTICS",
+          "number": "1",
+          "href": "/service/institutional-diagnostics"
+        },
+        {
+          "id": "2",
+          "title": "DEVELOPMENT OF REGULATIONS",
+          "number": "2",
+          "href": "/service/regulation-development"
+        },
+        {
+          "id": "3",
+          "title": "DEVELOPMENT OF STRATEGIC PLANS",
+          "number": "3",
+          "href": "/service/strategic-plans"
+        },
+        {
+          "id": "4",
+          "title": "SPECIALIZED TRAINING",
+          "number": "4",
+          "href": "/service/specialized-training"
+        },
+        {
+          "id": "5",
+          "title": "PUBLIC PROCUREMENT CONSULTING",
+          "number": "5",
+          "href": "/service/public-procurement"
+        },
+        {
+          "id": "6",
+          "title": "HUMAN RESOURCES CONSULTING",
+          "number": "6",
+          "href": "/service/consultoria-em-materia-de-recursos-humanos"
+        },
+        {
+          "id": "7",
+          "title": "SPECIALIZED LEGAL CONSULTING",
+          "number": "7",
+          "href": "/service/legal-consulting"
+        }
+      ]
+    },
+    "buttons": {
+      "viewAllNews": "VIEW ALL NEWS"
+    }
+  },
+  "DiagnosticsServiceDetails4": {
+    "1": {
+      "id": "1",
+      "number": "1",
+      "title": "Creation of Regulations",
+      "description": {
+        "1": "Creation of decrees and dispatches;",
+        "2": "Creation of regulations;",
+        "3": "Creation of notices."
+      }
+    }
+  },
+  "itemsNews4": {
+    "1": {
+      "date": "04/18/2024",
+      "content": "Representing the interests of various creditors in the bankruptcy process of Mexico's largest malt factory.",
+      "url": "/news/malt-factory-bankruptcy"
+    },
+    "2": {
+      "date": "04/19/2024",
+      "content": "New agreement signed with international partners for service expansion.",
+      "url": "/news/service-expansion-agreement"
+    },
+    "3": {
+      "date": "04/20/2024",
+      "content": "Launch of mentoring program for young lawyers.",
+      "url": "/news/mentoring-program"
+    },
+    "4": {
+      "date": "04/21/2024",
+      "content": "Participation in international conference on business law.",
+      "url": "/news/business-law-conference"
+    }
+  },
+
+  "servicesDetails5": {
+    "breadcrumb": {
+      "services": "SERVICES"
+    },
+    "diagnostics": {
+      "title": "Standards Development",
+      "description": "We also operate in the field of standards creation, regardless of their nature, whether internal or external. We work on creating procedural standards and assist in preparing the frameworks for compliance with these standards. Internally, we establish areas and departments, thereby taking care of the internal organization of any institution.",
+      "descriptionLabel": "Description",
+      "areasLabel": "Areas of Impact",
+      "areasDescription": "Standards development encompasses various areas of work"
+    },
+    "news": {
+      "title": "Service News",
+      "ViewAllNews": "VIEW ALL NEWS",
+      "BackToBegin": "BACK TO BEGINNING"
+    },
+    "serviceList": {
+      "title": "OUR SERVICES",
+      "items": [
+        {
+          "id": "1",
+          "title": "CONDUCTING INSTITUTIONAL DIAGNOSTICS",
+          "number": "1",
+          "href": "/service/institutional-diagnostics"
+        },
+        {
+          "id": "2",
+          "title": "STANDARDS DEVELOPMENT",
+          "number": "2",
+          "href": "/service/standards-development"
+        },
+        {
+          "id": "3",
+          "title": "STRATEGIC PLANNING",
+          "number": "3",
+          "href": "/service/strategic-planning"
+        },
+        {
+          "id": "4",
+          "title": "SPECIALIZED TRAINING",
+          "number": "4",
+          "href": "/service/specialized-training"
+        },
+        {
+          "id": "5",
+          "title": "PUBLIC PROCUREMENT CONSULTING",
+          "number": "5",
+          "href": "/service/public-procurement"
+        },
+        {
+          "id": "6",
+          "title": "HUMAN RESOURCES CONSULTING",
+          "number": "6",
+          "href": "/service/consultoria-em-materia-de-recursos-humanos"
+        },
+        {
+          "id": "7",
+          "title": "SPECIALIZED LEGAL CONSULTING",
+          "number": "7",
+          "href": "/service/legal-consulting"
+        }
+      ]
+    },
+    "buttons": {
+      "viewAllNews": "VIEW ALL NEWS"
+    }
+  },
+
+  "DiagnosticsServiceDetails5": {
+    "1": {
+      "id": "1",
+      "number": "1",
+      "title": "Corporate Law",
+      "description": {
+        "1": "Company formation;",
+        "2": "Change of company structures;",
+        "3": "Advisory to Boards of Directors."
+      }
+    },
+    "2": {
+      "id": "2",
+      "number": "2",
+      "title": "Administrative Law",
+      "description": {
+        "1": "Processing administrative procedures;",
+        "2": "Administrative litigation;",
+        "3": "Administrative formalities of public institutions;"
+      }
+    },
+    "3": {
+      "id": "3",
+      "number": "3",
+      "title": "Civil Law",
+      "description": {
+        "1": "Legalization of real and movable property;",
+        "2": "Drafting contracts;",
+        "3": "Representation and mandate."
+      }
+    }
+  },
+
+  "itemsNews5": {
+    "1": {
+      "date": "04/18/2024",
+      "content": "Representing the interests of several creditors in the bankruptcy proceedings of Mexico's largest malt factory",
+      "url": "/news/malt-factory-bankruptcy"
+    },
+    "2": {
+      "date": "04/19/2024",
+      "content": "New agreement signed with international partners for service expansion",
+      "url": "/news/service-expansion-agreement"
+    },
+    "3": {
+      "date": "04/20/2024",
+      "content": "Launch of a mentorship program for young lawyers",
+      "url": "/news/mentorship-program"
+    },
+    "4": {
+      "date": "04/21/2024",
+      "content": "Participation in an international conference on corporate law",
+      "url": "/news/corporate-law-conference"
+    }
+  },
+
+  "servicesDetails6": {
+    "breadcrumb": {
+      "services": "SERVICES"
+    },
+    "diagnostics": {
+      "title": "Specialized Training",
+      "description": "We also operate in the domain of creating regulations, regardless of their nature, whether internal or external. We work on the creation of procedural regulations and assist in preparing frameworks to ensure compliance with these regulations. We establish internal areas and departments, thus caring for the internal organization of any institution.",
+      "descriptionLabel": "Description",
+      "areasLabel": "Areas of Focus",
+      "areasDescription": "Regulation development covers various areas of work."
+    },
+    "news": {
+      "title": "Service News",
+      "ViewAllNews": "VIEW ALL NEWS",
+      "BackToBegin": "BACK TO BEGINNING"
+    },
+    "serviceList": {
+      "title": "OUR SERVICES",
+      "items": [
+        {
+          "id": "1",
+          "title": "CONDUCTING INSTITUTIONAL DIAGNOSTICS",
+          "number": "1",
+          "href": "/service/institutional-diagnostics"
+        },
+        {
+          "id": "2",
+          "title": "DEVELOPMENT OF REGULATIONS",
+          "number": "2",
+          "href": "/service/regulation-development"
+        },
+        {
+          "id": "3",
+          "title": "DEVELOPMENT OF STRATEGIC PLANS",
+          "number": "3",
+          "href": "/service/strategic-plans"
+        },
+        {
+          "id": "4",
+          "title": "SPECIALIZED TRAINING",
+          "number": "4",
+          "href": "/service/specialized-training"
+        },
+        {
+          "id": "5",
+          "title": "PUBLIC PROCUREMENT CONSULTING",
+          "number": "5",
+          "href": "/service/public-procurement"
+        },
+        {
+          "id": "6",
+          "title": "HUMAN RESOURCES CONSULTING",
+          "number": "6",
+          "href": "/service/consultoria-em-materia-de-recursos-humanos"
+        },
+        {
+          "id": "7",
+          "title": "SPECIALIZED LEGAL CONSULTING",
+          "number": "7",
+          "href": "/service/legal-consulting"
+        }
+      ]
+    },
+    "buttons": {
+      "viewAllNews": "VIEW ALL NEWS"
+    }
+  },
+  "DiagnosticsServiceDetails6": {
+    "1": {
+      "id": "1",
+      "number": "1",
+      "title": "Corporate Law",
+      "description": {
+        "1": "Establishment of companies;",
+        "2": "Modification of company structures;",
+        "3": "Advisory to Boards of Directors."
+      }
+    },
+    "2": {
+      "id": "2",
+      "number": "2",
+      "title": "Administrative Law",
+      "description": {
+        "1": "Processing of administrative procedures;",
+        "2": "Administrative litigation;",
+        "3": "Administrative formalities of public institutions;"
+      }
+    },
+    "3": {
+      "id": "3",
+      "number": "3",
+      "title": "Civil Law",
+      "description": {
+        "1": "Legalization of real estate and personal property;",
+        "2": "Drafting of contracts;",
+        "3": "Representation and mandate."
+      }
+    }
+  },
+  "itemsNews6": {
+    "1": {
+      "date": "04/18/2024",
+      "content": "Representing the interests of various creditors in the bankruptcy process of Mexico's largest malt factory.",
+      "url": "/news/malt-factory-bankruptcy"
+    },
+    "2": {
+      "date": "04/19/2024",
+      "content": "New agreement signed with international partners for service expansion.",
+      "url": "/news/service-expansion-agreement"
+    },
+    "3": {
+      "date": "04/20/2024",
+      "content": "Launch of mentoring program for young lawyers.",
+      "url": "/news/mentoring-program"
+    },
+    "4": {
+      "date": "04/21/2024",
+      "content": "Participation in international conference on business law.",
+      "url": "/news/business-law-conference"
+    }
+  },
+
+  "servicesDetails7": {
+    "breadcrumb": {
+      "services": "SERVICES"
+    },
+    "diagnostics": {
+      "title": "Conducting Institutional Diagnostics",
+      "description": "All construction and planning of an institution's activities requires conducting in-depth diagnostics to determine the real situation of the institution in order to create solutions for real problems that are more appropriate as they are based on real surveys of the organization's situation.",
+      "descriptionLabel": "Description",
+      "areasLabel": "Areas of focus",
+      "areasDescription": "The institutional diagnosis covers various areas of work"
+    },
+    "news": {
+      "title": "Service News",
+      "ViewAllNews": "VIEW ALL NEWS",
+      "BackToBegin": "BACK"
+    },
+    "serviceList": {
+      "title": "OUR SERVICES",
+      "items": [
+        {
+          "id": "1",
+          "title": "CONDUCTING INSTITUTIONAL DIAGNOSTICS",
+          "number": "1",
+          "href": "/service/institutional-diagnostics"
+        },
+        {
+          "id": "2",
+          "title": "DEVELOPMENT OF REGULATIONS",
+          "number": "2",
+          "href": "/service/regulation-development"
+        },
+        {
+          "id": "3",
+          "title": "DEVELOPMENT OF STRATEGIC PLANS",
+          "number": "3",
+          "href": "/service/strategic-plans"
+        },
+        {
+          "id": "4",
+          "title": "SPECIALIZED TRAINING",
+          "number": "4",
+          "href": "/service/specialized-training"
+        },
+        {
+          "id": "5",
+          "title": "PUBLIC PROCUREMENT CONSULTING",
+          "number": "5",
+          "href": "/service/public-procurement"
+        },
+        {
+          "id": "6",
+          "title": "HUMAN RESOURCES CONSULTING",
+          "number": "6",
+          "href": "/service/consultoria-em-materia-de-recursos-humanos"
+        },
+        {
+          "id": "7",
+          "title": "SPECIALIZED LEGAL CONSULTING",
+          "number": "7",
+          "href": "/service/legal-consulting"
+        }
+      ]
+    },
+    "buttons": {
+      "viewAllNews": "VIEW ALL NEWS"
+    }
+  },
+  "DiagnosticsServiceDetails7": {
+    "1": {
+      "id": "1",
+      "number": "1",
+      "title": "Normative diagnosis",
+      "description": {
+        "1": "Identification of existing regulations and norms in the institution;",
+        "2": "Analysis of the practical application of current norms and regulations;",
+        "3": "Identification of regulatory gaps in the institution."
+      }
+    },
+    "2": {
+      "id": "2",
+      "number": "2",
+      "title": "Legal diagnosis",
+      "description": {
+        "1": "Survey of data from the institution's legal processes;",
+        "2": "Identification of the main legal documents that are processed in the institution;",
+        "3": "Identification of the legal regime applicable to the institution."
+      }
+    },
+    "3": {
+      "id": "3",
+      "number": "3",
+      "title": "Training diagnosis",
+      "description": {
+        "1": "Identification of the employees' training framework;",
+        "2": "Identification of employees' training needs."
+      }
+    },
+    "4": {
+      "id": "4",
+      "number": "4",
+      "title": "Archive diagnosis",
+      "description": {
+        "1": "Survey of the main documents processed in the institution;",
+        "2": "Identification of the organization method for the institution's archives."
+      }
+    }
+  },
+
+  "itemsNews7": {
+    "1": {
+      "date": "04/18/2024",
+      "content": "Representing the interests of various creditors in the bankruptcy process of Mexico's largest malt factory",
+      "url": "/news/malt-factory-bankruptcy"
+    },
+    "2": {
+      "date": "04/19/2024",
+      "content": "New agreement signed with international partners for service expansion",
+      "url": "/news/service-expansion-agreement"
+    },
+    "3": {
+      "date": "04/20/2024",
+      "content": "Launch of mentoring program for young lawyers",
+      "url": "/news/mentoring-program"
+    },
+    "4": {
+      "date": "04/21/2024",
+      "content": "Participation in international conference on business law",
+      "url": "/news/business-law-conference"
+    }
+  },
+  "team": {
+    "title": "Consullab is eager to introduce itself to you",
+    "description": "We look beyond today's issues. We also like to look at tomorrow's opportunities and challenges. To the future and to your point on the horizon. We do this with a team of enthusiastic experts who possess all the necessary legal knowledge on the path to a sustainable and successful future.",
+    "buttonText": "OUR TEAM",
+    "experiencedTeam": {
+      "title": "An experienced and diverse team",
+      "description": "We have over 20 years of experience among consultants, lawyers, economists, and managers with expertise in various fields"
+    },
+    "privateSection": {
+      "title": "Private",
+      "description": "Whether it's the end of your relationship or a dispute over the resolution of a will, legal issues of personal and family law and inheritance law can have a profound impact on your personal life. Moreover, they are often accompanied by many emotions. Our experienced specialists know this better than anyone. We are happy to help you so that you can look to the future with confidence."
+    },
+    "ourTeam": {
+      "title": "Our team",
+      "members": {
+        "name": "Alexandre Francisco",
+        "title": "Lawyer"
+      }
+    }
+  },
+  "career": {
+    "title": "Career",
+    "intro": {
+      "description": "We take pride in bringing together extraordinary people to produce extraordinary results.<guidelines> We would like to have the opportunity to meet candidates interested in joining a team with a solid reputation for excellence and innovation.</guidelines>",
+      "button": "VIEW JOB OPPORTUNITIES"
+    },
+    "benefits": {
+      "title": "Our benefits",
+      "subtitle": "Feel good about coming to work with us.",
+      "description": "We offer an exceptional work environment with great growth opportunities"
+    },
+    "offerings": {
+      "title": "What we offer",
+      "items": [
+        {
+          "title": "COMMUNITY INVOLVEMENT",
+          "number": "01"
+        },
+        {
+          "title": "PARTICIPATION IN CHALLENGING PROJECTS",
+          "number": "02"
+        },
+        {
+          "title": "PROFESSIONAL GROWTH",
+          "number": "03"
+        },
+        {
+          "title": "PROFESSIONAL GROWTH",
+          "number": "04"
+        }
+      ]
+    },
+    "opportunities": {
+      "title": "FEATURED CAREER OPPORTUNITIES",
+      "jobs": [
+        {
+          "title": "Accounting Assistant",
+          "link": "/equipa/carreira/uxiliar-de-contabilidade"
+        },
+        {
+          "title": "Accounting Assistant",
+          "link": "/equipa/carreira/uxiliar-de-contabilidade"
+        },
+        {
+          "title": "Accounting Assistant",
+          "link": "/equipa/carreira/uxiliar-de-contabilidade"
+        },
+        {
+          "title": "Accounting Assistant",
+          "link": "/equipa/carreira/uxiliar-de-contabilidade"
+        },
+        {
+          "title": "Accounting Assistant",
+          "link": "/equipa/carreira/uxiliar-de-contabilidade"
+        }
+      ]
+    }
+  },
+
+  "job_opportunities": {
+    "buttonText1": "BACK TO CAREER",
+    "title": "Accounting Assistant",
+    "mode": "Full-time, On-site",
+    "paragraphs": [
+      {
+        "title": "What will you work on?",
+        "paragraphs": "One of the most significant changes in the new labor laws is the flexibility of work hours. The legislation now allows employers and employees to negotiate more adaptable schedules to suit both parties' needs. <paragraph>This includes the possibility of reduced work hours, compressed workweeks, and the adoption of flexible hours, as long as the legal limits are respected. According to experts, this flexibility can benefit both companies and workers by promoting a more balanced and productive work environment. However, it's essential that these negotiations are formalized through collective or individual agreements to avoid future conflicts and ensure that workers' rights are preserved.</paragraph>"
+      },
+      {
+        "title": "Your role",
+        "paragraphs": "One of the most significant changes in the new labor laws is the flexibility of work hours. The legislation now allows employers and employees to negotiate more adaptable schedules to suit both parties' needs. This includes the possibility of reduced work hours, compressed workweeks, and the adoption of flexible hours, as long as the legal limits are respected.<paragraph> According to experts, this flexibility can benefit both companies and workers by promoting a more balanced and productive work environment. However, it's essential that these negotiations are formalized through collective or individual agreements to avoid future conflicts and ensure that workers' rights are preserved.</paragraph>"
+      },
+      {
+        "title": "Requirements",
+        "paragraphs": "One of the most significant changes in the new labor laws is the flexibility of work hours. The legislation now allows employers and employees to negotiate more adaptable schedules to suit both parties' needs. This includes the possibility of reduced work hours, compressed workweeks, and the adoption of flexible hours, as long as the legal limits are respected.<paragraph> According to experts, this flexibility can benefit both companies and workers by promoting a more balanced and productive work environment. However, it's essential that these negotiations are formalized through collective or individual agreements to avoid future conflicts and ensure that workers' rights are preserved.</paragraph>"
+      },
+      {
+        "title": "What do we offer?",
+        "paragraphs": "One of the most significant changes in the new labor laws is the flexibility of work hours. The legislation now allows employers and employees to negotiate more adaptable schedules to suit both parties' needs. This includes the possibility of reduced work hours, compressed workweeks, and the adoption of flexible hours, as long as the legal limits are respected.<paragraph> According to experts, this flexibility can benefit both companies and workers by promoting a more balanced and productive work environment. However, it's essential that these negotiations are formalized through collective or individual agreements to avoid future conflicts and ensure that workers' rights are preserved.</paragraph>"
+      }
+    ],
+
+    "ListOfferings": {
+      "title": "What do we offer?",
+      "description": "We focus on health, wealth, and strengthening relationships...",
+      "benefits": [
+        "Fully remote work with flexible hours",
+        "Competitive salary",
+        "Opportunity to become a co-owner of the cooperative",
+        "Individual career development plan",
+        "Friendly team and company culture",
+        "Prioritization of mental and physical health in the workplace...",
+        "Strengthening relationships for engineering alongside colleagues who value growth mindsets..."
+      ]
+    },
+    "buttonText2": "APPLY FOR POSITION"
+  },
+
+  "DetailsTeam": {
+    "buttonText": "Back to team",
+    "title": "Alexandre Francisco",
+    "description1": "Alexandre Francisco is a legal consultant at Consullab, with over 15 years of experience in the legal sector. Specializing in Business and Contract Law, Alexandre stands out for his ability to develop strategic legal solutions for companies from various sectors. Throughout his career, he has worked at renowned law firms and advised large corporations on issues related to corporate governance, compliance, mergers, and acquisitions.",
+
+    "description2": "Alexandre holds a Law degree from XYZ University and a postgraduate degree in Business Law from ABC College. Additionally, he has participated in extension courses on international law and arbitration. Known for his professionalism and ethics, he is often invited to speak at events on topics related to innovation in Business Law.",
+
+    "description3": "With his commitment to helping companies navigate legal complexities safely, Alexandre significantly contributes to the success of Consullab's clients.",
+    "expertise": "Expertise",
+    "expertise1": "INSTITUTIONAL DIAGNOSTICS",
+    "expertise2": "STRATEGIC PLANNING DEVELOPMENT",
+    "expertiseNumber1": "01",
+    "expertiseNumber2": "02"
+  },
+
+  "aboutUS": {
+    "title": "We are <break> Consullab</break>",
+    "subtitle": "Our company",
+    "description": "We are an Angolan law firm operating in the field of legal, financial, and tax consulting. In general, we provide all types of support through a modality we call institutional consulting to highlight the integrated and multifaceted perspective of our operations.",
+    "subtitle2": "The Story",
+    "description2": "Consullab emerged from the vision of establishing strong and sustainable partnerships that ensure the development and growth of institutions, with a focus on public and private companies, as well as other entities. Consullab was built on the belief that law can and should be a powerful tool for success, not an obstacle to overcome.",
+
+    "timeline": {
+      "timelineTitle": "People and projects matter in the development of institutions",
+      "2023": {
+        "year": "2023",
+        "description": "We started our journey in the world of legal consulting"
+      },
+      "2024_1": {
+        "year": "2024",
+        "description": "We officially joined the group of companies in the Lab Group"
+      },
+      "2024_2": {
+        "year": "2024",
+        "description": "We introduced training into the range of services we provide"
+      }
+    },
+    "team_overview": {
+      "title": "You don't build <break> an empire alone</break> ",
+      "subtitle": "We bring together an extraordinary group of people, with expertise in various areas to build a company of excellence",
+      "paragraph1": "By complementing each other's skills, we act with diligence and a quiet determination to craft compelling arguments that effectively resolve critical situations.",
+      "paragraph2": "Our unique structure allows us to leverage inclusion, flexibility, and collaboration to challenge expectations.",
+      "paragraph3": "With our partners and senior team always present, we provide hands-on experience in all relationships, focusing on delivering a truly customer-centered experience.",
+      "button_text": "SEE TEAM"
+    },
+    "teamCulture": {
+      "title": "A work culture with strong values.",
+      "subtitle": "The values of our culture shape our commitment to providing unparalleled services with the excellence that is required"
+    },
+    "topic": {
+      "topic1": {
+        "title": "Democracy",
+        "description": "Our projects are built together with partners/clients, in a perspective of ongoing and free dialogue."
+      },
+      "topic2": {
+        "title": "Transparency",
+        "description": "Our projects prioritize well-founded and justifiable solutions, with no doubts about their origin and efficiency."
+      },
+      "topic3": {
+        "title": "Progress",
+        "description": "We monitor our partners/clients and measure their growth. The initially determined goals are regularly assessed, with a strong focus on their implementation. We care about the individual growth of employees, always from the perspective of collective and institutional growth."
+      },
+      "topic4": {
+        "title": "Innovation",
+        "description": "We apply and ensure the implementation of the most noble and innovative techniques related to human capital management and beyond."
+      }
+    },
+    "partners": {
+      "title": "Our Partners",
+      "subtitle": "The values of our culture shape our commitment to providing unparalleled services with the excellence that is required",
+      "testimonial": {
+        "partner_name": "Jorge <break> Miguel</break>",
+        "partner_role": "Partner",
+        "quote": "We believe that the true value of legal consultancy lies in the ability to anticipate problems and create strategies that protect and boost our clients' businesses."
+      }
+    }
+  },
+
+  "blog": {
+    "readArticle": "READ ARTICLE",
+    "title": "LATEST NEWS",
+    "titleMessage": "A success case among several companies in the legal market",
+    "swipeToSeeMore": "Swipe to see more",
+    "titleNews": "NEWS",
+    "loadMore": "LOAD MORE",
+    "newLaborRules": "New Labor Rules Come Into Effect and Impact Labor Relations",
+    "articleDate": "January 28, 2024"
+  },
+
+  "DetailsBlog": {
+    "button_text": "BACK TO NEWS",
+    "title": "New Labor Rules Come into Effect and Impact Labor Relations",
+    "date": "January 28, 2024",
+    "article_intro": "The Brazilian labor landscape has undergone significant changes with the implementation of a new set of rules that promises to transform labor relations in the country.",
+    "paragraphs": [
+      "One of the most notable changes in the new labor rules is the flexibility of working hours. Legislation now allows employers and employees to negotiate work hours that better fit their needs. This includes the possibility of reduced work hours, compressed work weeks, and the adoption of flexible schedules, as long as the limits established by law are respected.",
+      "According to experts, this flexibility can benefit both companies and workers, promoting a more balanced and productive work environment. However, it is essential that these negotiations are formalized through collective or individual agreements to avoid future conflicts and ensure that workers' rights are preserved.",
+      "The new guidelines also brought changes to workers' vacation rights. Now, vacations can be divided into up to three periods, one of which must be at least 14 consecutive days. Additionally, employees have the option to 'sell' up to 1/3 of their vacation time, a practice that was already common but is now more clearly regulated.",
+      "This change aims to provide greater flexibility for workers, allowing them to enjoy rest periods at different times of the year. For companies, this change may facilitate the management of absences and the maintenance of productivity.",
+      "With the rise of remote work, especially after the pandemic, the new labor rules include clearer regulations for telecommuting. Companies now need to formalize the telecommuting arrangement in writing, establishing working conditions, responsibilities of each party, and the way to control working hours.",
+      "Moreover, the rules also provide that costs related to telecommuting, such as internet, electricity, and equipment, must be negotiated between employer and employee. The regulation seeks to provide legal security for both parties and avoid disputes that may arise from this new work model.",
+      "Changes in labor rules require immediate adaptation by companies, which need to review their contracts, internal policies, and management practices to comply with the new requirements. Experts warn that failure to comply with the new rules can result in severe penalties, including fines and labor lawsuits.",
+      "On the other hand, employees should also be aware of the new provisions, understanding their rights and the possibilities now available to them. Knowledge and correct application of these new rules are essential to avoid conflicts and ensure a healthy and productive working relationship."
+    ],
+    "author": "Written and published by",
+    "author_name": "Helton Faria",
+    "share_article": "Share article",
+    "copy_link": "Copy link",
+    "copied": "Copied!",
+    "read_article": "READ ARTICLE",
+    "all_news": "ALL NEWS",
+    "card_description": "José-Manuel García Represa is the author of a chapter in the International Chamber of Commerce book 'Navigating the New Contents of International Public Policy'"
+  },
+  "privacyPolicy": {
+    "title": "Privacy Policy",
+    "intro": "This Privacy Notice (“Notice”) describes how LGC Consulting collects and uses your personal data in accordance with the General Data Protection Regulation and other applicable data protection and privacy laws. It tells you what Personal Data LGC Consulting collects, why we need it, how we use it, and what safeguards are in place to keep it secure.",
+    "accordion": [
+      {
+        "title": "Data Controller",
+        "content": "LGC Consulting is the Data Controller concerning your Personal Data and is committed to protecting the privacy rights of individuals, including your rights."
+      },
+      {
+        "title": "Information Collection",
+        "content": "We do not collect personal information automatically. Data such as name, email, and phone number, provided by visitors via contact forms, is used exclusively for communication purposes."
+      },
+      {
+        "title": "Use of Information",
+        "content": "Personal information submitted will be used exclusively to respond to inquiries and provide requested information. We do not share this data with third parties."
+      },
+      {
+        "title": "Cookies and Tracking Technologies",
+        "content": "We use cookies to enhance the browsing experience and personalize content. By continuing to browse, you agree to our use of cookies."
+      },
+      {
+        "title": "Links to Third-Party Sites",
+        "content": "This website may contain links to other sites. We are not responsible for the content or privacy practices of external sites."
+      },
+      {
+        "title": "Contact",
+        "content": "For more information about our privacy policy, please contact us at geral@consullab.co.ao."
+      }
+    ]
+  },
+  "TermsConditions": {
+    "title": "Terms and Conditions",
+    "intro": "This Privacy Notice (“Notice”) describes how LGC Consulting collects and uses your personal data in accordance with the General Data Protection Regulation and other applicable data protection and privacy laws. It tells you what Personal Data LGC Consulting collects, why we need it, how we use it, and what safeguards are in place to keep it secure.",
+    "accordion": [
+      {
+        "title": "Use of Content",
+        "content": "The content on this site is provided for informational purposes about Consullab. Reproduction of any material is prohibited without prior permission."
+      },
+      {
+        "title": "Limitation of Liability",
+        "content": "While we strive to keep information accurate, we do not guarantee the accuracy or completeness of the website content and are not responsible for any damages resulting from the use of the provided information."
+      },
+      {
+        "title": "Modifications",
+        "content": "Consullab reserves the right to modify these Terms of Use at any time without prior notice. Visitors are encouraged to review the terms periodically."
+      },
+      {
+        "title": "Contact",
+        "content": "For questions about these Terms of Use, please contact us at geral@consullab.co.ao."
+      }
+    ]
+  },
+  "Contacts": {
+    "title": "Contacts",
+    "subtitle": "Social Media",
+    "location": "Luanda Municipality, Urban District and Ingombota Neighborhood, Major Kanhangulo Street, Building No. 101."
+  },
+
+  "serviceNotFound": {
+    "title": "Service Not Found",
+    "description": "Sorry, we couldn't find the service you are looking for. It may have been moved or no longer exists.",
+    "backToServices": "Back to all services"
+  },
+  "Metadata": {
+    "defaultTitle": "Consullab | Strategic Legal Consulting in Angola",
+    "defaultDescription": "Innovative and personalized legal solutions for institutions in Angola. We transform legal challenges into growth opportunities.",
+    "ogImageAlt": "Consullab - Excellence in Legal and Institutional Consulting",
+    "defaultKeywords":"legal consulting angola,corporate law,legal solutions,lawyers angol.institutional consulting,corporate advisory"
+    ,
+
+    "homeTitle": "Consullab | People and Projects that Transform Institutions",
+    "homeDescription": "We enhance institutional development through strategic legal consulting. Expertise, innovation, and concrete results for your company.",
+    
+    "servicesTitle": "Specialized Legal Solutions",
+    "servicesDescription": "We navigate the most complex areas of law, offering personalized services in legal consulting, public procurement, and regulatory development.",
+    
+    "aboutTitle": "Our Story, Our Mission",
+    "aboutDescription": "Discover how Consullab became a reference in legal consulting in Angola, transforming legal challenges into growth opportunities.",
+    
+    "teamTitle": "Experts in Law and Strategy",
+    "teamDescription": "Meet our multidisciplinary team of certified lawyers and consultants, specialized in the most diverse areas of corporate law.",
+    
+    "blogTitle": "Legal and Business Insights",
+    "blogDescription": "Follow specialized analyses, trends, and articles that connect law, strategy, and institutional development in Angola.",
+    
+    "careersTitle": "Join Our Team",
+    "careersDescription": "Explore professional growth opportunities at Consullab. Join a team that transforms the Angolan legal landscape.",
+    
+    "contactTitle": "Connect with Specialists",
+    "contactDescription": "Get in touch and discover how we can transform your institution's legal challenges into competitive advantages.",
+    
+    "privacyPolicyTitle": "Commitment to Data Protection",
+    "privacyPolicyDescription": "Transparency in personal data handling: our ethical commitment to privacy and information security.",
+    "privacyPolicyKeywords": "privacy policy,data protection,information security,GDPR Angola",
+
+    "termsConditionsTitle": "Terms of Use and Responsibility",
+    "termsConditionsDescription": "Clear conditions that govern our relationship, ensuring transparency, ethics, and legal security for our clients.",
+    "termsConditionsKeywords": "terms of use,contractual conditions,legal responsibility,consullab security"
+    
+  },
+  "pathnames": {
+    "services": "services",
+    "team": {
+      "team": "team",
+      "id": "our-team",
+      "careers": "careers"
+    },
+    "about-us": "about-us",
+    "blog": "blog",
+    "contact": "contact",
+    "termsConditions": "terms-and-conditions",
+    "privacyPolicy": "privacy-policy"
+  }
+}
